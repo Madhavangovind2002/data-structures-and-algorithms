@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\ReverseSinglyLinkedList\ReverseSinglyLinkedList\bin\Debug\net10.0\ReverseSinglyLinkedList.exe
+C:\Users\mdhanabalan\Videos\Striver\ReverseSinglyLinkedList\ReverseSinglyLinkedList\bin\Debug\net10.0\ReverseSinglyLinkedList.deps.json
+C:\Users\mdhanabalan\Videos\Striver\ReverseSinglyLinkedList\ReverseSinglyLinkedList\bin\Debug\net10.0\ReverseSinglyLinkedList.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\ReverseSinglyLinkedList\ReverseSinglyLinkedList\bin\Debug\net10.0\ReverseSinglyLinkedList.dll
+C:\Users\mdhanabalan\Videos\Striver\ReverseSinglyLinkedList\ReverseSinglyLinkedList\bin\Debug\net10.0\ReverseSinglyLinkedList.pdb
+C:\Users\mdhanabalan\Videos\Striver\ReverseSinglyLinkedList\ReverseSinglyLinkedList\obj\Debug\net10.0\ReverseSinglyLinkedList.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\ReverseSinglyLinkedList\ReverseSinglyLinkedList\obj\Debug\net10.0\ReverseSinglyLinkedList.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\ReverseSinglyLinkedList\ReverseSinglyLinkedList\obj\Debug\net10.0\ReverseSinglyLinkedList.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\ReverseSinglyLinkedList\ReverseSinglyLinkedList\obj\Debug\net10.0\ReverseSinglyLinkedList.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\ReverseSinglyLinkedList\ReverseSinglyLinkedList\obj\Debug\net10.0\ReverseSinglyLinkedList.dll
+C:\Users\mdhanabalan\Videos\Striver\ReverseSinglyLinkedList\ReverseSinglyLinkedList\obj\Debug\net10.0\refint\ReverseSinglyLinkedList.dll
+C:\Users\mdhanabalan\Videos\Striver\ReverseSinglyLinkedList\ReverseSinglyLinkedList\obj\Debug\net10.0\ReverseSinglyLinkedList.pdb
+C:\Users\mdhanabalan\Videos\Striver\ReverseSinglyLinkedList\ReverseSinglyLinkedList\obj\Debug\net10.0\ReverseSinglyLinkedList.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\ReverseSinglyLinkedList\ReverseSinglyLinkedList\obj\Debug\net10.0\ref\ReverseSinglyLinkedList.dll

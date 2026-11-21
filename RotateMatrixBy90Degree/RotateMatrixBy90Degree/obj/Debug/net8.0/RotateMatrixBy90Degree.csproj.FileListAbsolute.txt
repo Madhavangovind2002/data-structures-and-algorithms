@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\RotateMatrixBy90Degree\RotateMatrixBy90Degree\bin\Debug\net8.0\RotateMatrixBy90Degree.exe
+C:\Users\mdhanabalan\Videos\Striver\RotateMatrixBy90Degree\RotateMatrixBy90Degree\bin\Debug\net8.0\RotateMatrixBy90Degree.deps.json
+C:\Users\mdhanabalan\Videos\Striver\RotateMatrixBy90Degree\RotateMatrixBy90Degree\bin\Debug\net8.0\RotateMatrixBy90Degree.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\RotateMatrixBy90Degree\RotateMatrixBy90Degree\bin\Debug\net8.0\RotateMatrixBy90Degree.dll
+C:\Users\mdhanabalan\Videos\Striver\RotateMatrixBy90Degree\RotateMatrixBy90Degree\bin\Debug\net8.0\RotateMatrixBy90Degree.pdb
+C:\Users\mdhanabalan\Videos\Striver\RotateMatrixBy90Degree\RotateMatrixBy90Degree\obj\Debug\net8.0\RotateMatrixBy90Degree.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\RotateMatrixBy90Degree\RotateMatrixBy90Degree\obj\Debug\net8.0\RotateMatrixBy90Degree.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\RotateMatrixBy90Degree\RotateMatrixBy90Degree\obj\Debug\net8.0\RotateMatrixBy90Degree.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\RotateMatrixBy90Degree\RotateMatrixBy90Degree\obj\Debug\net8.0\RotateMatrixBy90Degree.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\RotateMatrixBy90Degree\RotateMatrixBy90Degree\obj\Debug\net8.0\RotateMatrixBy90Degree.dll
+C:\Users\mdhanabalan\Videos\Striver\RotateMatrixBy90Degree\RotateMatrixBy90Degree\obj\Debug\net8.0\refint\RotateMatrixBy90Degree.dll
+C:\Users\mdhanabalan\Videos\Striver\RotateMatrixBy90Degree\RotateMatrixBy90Degree\obj\Debug\net8.0\RotateMatrixBy90Degree.pdb
+C:\Users\mdhanabalan\Videos\Striver\RotateMatrixBy90Degree\RotateMatrixBy90Degree\obj\Debug\net8.0\RotateMatrixBy90Degree.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\RotateMatrixBy90Degree\RotateMatrixBy90Degree\obj\Debug\net8.0\ref\RotateMatrixBy90Degree.dll

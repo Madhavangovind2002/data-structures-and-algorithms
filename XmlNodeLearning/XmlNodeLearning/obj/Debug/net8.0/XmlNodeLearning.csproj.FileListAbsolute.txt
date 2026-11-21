@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\XmlNodeLearning\XmlNodeLearning\bin\Debug\net8.0\XmlNodeLearning.exe
+C:\Users\mdhanabalan\Videos\Striver\XmlNodeLearning\XmlNodeLearning\bin\Debug\net8.0\XmlNodeLearning.deps.json
+C:\Users\mdhanabalan\Videos\Striver\XmlNodeLearning\XmlNodeLearning\bin\Debug\net8.0\XmlNodeLearning.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\XmlNodeLearning\XmlNodeLearning\bin\Debug\net8.0\XmlNodeLearning.dll
+C:\Users\mdhanabalan\Videos\Striver\XmlNodeLearning\XmlNodeLearning\bin\Debug\net8.0\XmlNodeLearning.pdb
+C:\Users\mdhanabalan\Videos\Striver\XmlNodeLearning\XmlNodeLearning\obj\Debug\net8.0\XmlNodeLearning.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\XmlNodeLearning\XmlNodeLearning\obj\Debug\net8.0\XmlNodeLearning.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\XmlNodeLearning\XmlNodeLearning\obj\Debug\net8.0\XmlNodeLearning.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\XmlNodeLearning\XmlNodeLearning\obj\Debug\net8.0\XmlNodeLearning.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\XmlNodeLearning\XmlNodeLearning\obj\Debug\net8.0\XmlNodeLearning.dll
+C:\Users\mdhanabalan\Videos\Striver\XmlNodeLearning\XmlNodeLearning\obj\Debug\net8.0\refint\XmlNodeLearning.dll
+C:\Users\mdhanabalan\Videos\Striver\XmlNodeLearning\XmlNodeLearning\obj\Debug\net8.0\XmlNodeLearning.pdb
+C:\Users\mdhanabalan\Videos\Striver\XmlNodeLearning\XmlNodeLearning\obj\Debug\net8.0\XmlNodeLearning.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\XmlNodeLearning\XmlNodeLearning\obj\Debug\net8.0\ref\XmlNodeLearning.dll

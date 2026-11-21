@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\Sorting\InsertionSort\obj\Debug\net9.0\InsertionSort.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\Sorting\InsertionSort\obj\Debug\net9.0\InsertionSort.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\Sorting\InsertionSort\obj\Debug\net9.0\InsertionSort.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\Sorting\InsertionSort\obj\Debug\net9.0\InsertionSort.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\Sorting\InsertionSort\bin\Debug\net9.0\InsertionSort.exe
+C:\Users\mdhanabalan\Videos\Striver\Sorting\InsertionSort\bin\Debug\net9.0\InsertionSort.deps.json
+C:\Users\mdhanabalan\Videos\Striver\Sorting\InsertionSort\bin\Debug\net9.0\InsertionSort.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\Sorting\InsertionSort\bin\Debug\net9.0\InsertionSort.dll
+C:\Users\mdhanabalan\Videos\Striver\Sorting\InsertionSort\bin\Debug\net9.0\InsertionSort.pdb
+C:\Users\mdhanabalan\Videos\Striver\Sorting\InsertionSort\obj\Debug\net9.0\InsertionSort.dll
+C:\Users\mdhanabalan\Videos\Striver\Sorting\InsertionSort\obj\Debug\net9.0\refint\InsertionSort.dll
+C:\Users\mdhanabalan\Videos\Striver\Sorting\InsertionSort\obj\Debug\net9.0\InsertionSort.pdb
+C:\Users\mdhanabalan\Videos\Striver\Sorting\InsertionSort\obj\Debug\net9.0\InsertionSort.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\Sorting\InsertionSort\obj\Debug\net9.0\ref\InsertionSort.dll

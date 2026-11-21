@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\PalindromePartioning\PalindromePartioning\bin\Debug\net10.0\PalindromePartioning.exe
+C:\Users\mdhanabalan\Videos\Striver\PalindromePartioning\PalindromePartioning\bin\Debug\net10.0\PalindromePartioning.deps.json
+C:\Users\mdhanabalan\Videos\Striver\PalindromePartioning\PalindromePartioning\bin\Debug\net10.0\PalindromePartioning.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\PalindromePartioning\PalindromePartioning\bin\Debug\net10.0\PalindromePartioning.dll
+C:\Users\mdhanabalan\Videos\Striver\PalindromePartioning\PalindromePartioning\bin\Debug\net10.0\PalindromePartioning.pdb
+C:\Users\mdhanabalan\Videos\Striver\PalindromePartioning\PalindromePartioning\obj\Debug\net10.0\PalindromePartioning.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\PalindromePartioning\PalindromePartioning\obj\Debug\net10.0\PalindromePartioning.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\PalindromePartioning\PalindromePartioning\obj\Debug\net10.0\PalindromePartioning.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\PalindromePartioning\PalindromePartioning\obj\Debug\net10.0\PalindromePartioning.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\PalindromePartioning\PalindromePartioning\obj\Debug\net10.0\PalindromePartioning.dll
+C:\Users\mdhanabalan\Videos\Striver\PalindromePartioning\PalindromePartioning\obj\Debug\net10.0\refint\PalindromePartioning.dll
+C:\Users\mdhanabalan\Videos\Striver\PalindromePartioning\PalindromePartioning\obj\Debug\net10.0\PalindromePartioning.pdb
+C:\Users\mdhanabalan\Videos\Striver\PalindromePartioning\PalindromePartioning\obj\Debug\net10.0\PalindromePartioning.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\PalindromePartioning\PalindromePartioning\obj\Debug\net10.0\ref\PalindromePartioning.dll

@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\RemoveNthNodeFromLinkedList\RemoveNthNodeFromLinkedList\bin\Debug\net10.0\RemoveNthNodeFromLinkedList.exe
+C:\Users\mdhanabalan\Videos\Striver\RemoveNthNodeFromLinkedList\RemoveNthNodeFromLinkedList\bin\Debug\net10.0\RemoveNthNodeFromLinkedList.deps.json
+C:\Users\mdhanabalan\Videos\Striver\RemoveNthNodeFromLinkedList\RemoveNthNodeFromLinkedList\bin\Debug\net10.0\RemoveNthNodeFromLinkedList.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\RemoveNthNodeFromLinkedList\RemoveNthNodeFromLinkedList\bin\Debug\net10.0\RemoveNthNodeFromLinkedList.dll
+C:\Users\mdhanabalan\Videos\Striver\RemoveNthNodeFromLinkedList\RemoveNthNodeFromLinkedList\bin\Debug\net10.0\RemoveNthNodeFromLinkedList.pdb
+C:\Users\mdhanabalan\Videos\Striver\RemoveNthNodeFromLinkedList\RemoveNthNodeFromLinkedList\obj\Debug\net10.0\RemoveNthNodeFromLinkedList.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\RemoveNthNodeFromLinkedList\RemoveNthNodeFromLinkedList\obj\Debug\net10.0\RemoveNthNodeFromLinkedList.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\RemoveNthNodeFromLinkedList\RemoveNthNodeFromLinkedList\obj\Debug\net10.0\RemoveNthNodeFromLinkedList.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\RemoveNthNodeFromLinkedList\RemoveNthNodeFromLinkedList\obj\Debug\net10.0\RemoveNthNodeFromLinkedList.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\RemoveNthNodeFromLinkedList\RemoveNthNodeFromLinkedList\obj\Debug\net10.0\RemoveNthNodeFromLinkedList.dll
+C:\Users\mdhanabalan\Videos\Striver\RemoveNthNodeFromLinkedList\RemoveNthNodeFromLinkedList\obj\Debug\net10.0\refint\RemoveNthNodeFromLinkedList.dll
+C:\Users\mdhanabalan\Videos\Striver\RemoveNthNodeFromLinkedList\RemoveNthNodeFromLinkedList\obj\Debug\net10.0\RemoveNthNodeFromLinkedList.pdb
+C:\Users\mdhanabalan\Videos\Striver\RemoveNthNodeFromLinkedList\RemoveNthNodeFromLinkedList\obj\Debug\net10.0\RemoveNthNodeFromLinkedList.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\RemoveNthNodeFromLinkedList\RemoveNthNodeFromLinkedList\obj\Debug\net10.0\ref\RemoveNthNodeFromLinkedList.dll

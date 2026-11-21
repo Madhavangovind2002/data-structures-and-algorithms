@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\SumofSubset2\SumofSubset2\bin\Debug\net10.0\SumofSubset2.exe
+C:\Users\mdhanabalan\Videos\Striver\SumofSubset2\SumofSubset2\bin\Debug\net10.0\SumofSubset2.deps.json
+C:\Users\mdhanabalan\Videos\Striver\SumofSubset2\SumofSubset2\bin\Debug\net10.0\SumofSubset2.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\SumofSubset2\SumofSubset2\bin\Debug\net10.0\SumofSubset2.dll
+C:\Users\mdhanabalan\Videos\Striver\SumofSubset2\SumofSubset2\bin\Debug\net10.0\SumofSubset2.pdb
+C:\Users\mdhanabalan\Videos\Striver\SumofSubset2\SumofSubset2\obj\Debug\net10.0\SumofSubset2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\SumofSubset2\SumofSubset2\obj\Debug\net10.0\SumofSubset2.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\SumofSubset2\SumofSubset2\obj\Debug\net10.0\SumofSubset2.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\SumofSubset2\SumofSubset2\obj\Debug\net10.0\SumofSubset2.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\SumofSubset2\SumofSubset2\obj\Debug\net10.0\SumofSubset2.dll
+C:\Users\mdhanabalan\Videos\Striver\SumofSubset2\SumofSubset2\obj\Debug\net10.0\refint\SumofSubset2.dll
+C:\Users\mdhanabalan\Videos\Striver\SumofSubset2\SumofSubset2\obj\Debug\net10.0\SumofSubset2.pdb
+C:\Users\mdhanabalan\Videos\Striver\SumofSubset2\SumofSubset2\obj\Debug\net10.0\SumofSubset2.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\SumofSubset2\SumofSubset2\obj\Debug\net10.0\ref\SumofSubset2.dll

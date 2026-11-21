@@ -1,0 +1,6 @@
+@JWTAuthnetication_HostAddress = http://localhost:5182
+
+GET {{JWTAuthnetication_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

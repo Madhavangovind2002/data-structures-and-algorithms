@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\PowerInRecursion\PowerInRecursion\bin\Debug\net10.0\PowerInRecursion.exe
+C:\Users\mdhanabalan\Videos\Striver\PowerInRecursion\PowerInRecursion\bin\Debug\net10.0\PowerInRecursion.deps.json
+C:\Users\mdhanabalan\Videos\Striver\PowerInRecursion\PowerInRecursion\bin\Debug\net10.0\PowerInRecursion.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\PowerInRecursion\PowerInRecursion\bin\Debug\net10.0\PowerInRecursion.dll
+C:\Users\mdhanabalan\Videos\Striver\PowerInRecursion\PowerInRecursion\bin\Debug\net10.0\PowerInRecursion.pdb
+C:\Users\mdhanabalan\Videos\Striver\PowerInRecursion\PowerInRecursion\obj\Debug\net10.0\PowerInRecursion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\PowerInRecursion\PowerInRecursion\obj\Debug\net10.0\PowerInRecursion.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\PowerInRecursion\PowerInRecursion\obj\Debug\net10.0\PowerInRecursion.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\PowerInRecursion\PowerInRecursion\obj\Debug\net10.0\PowerInRecursion.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\PowerInRecursion\PowerInRecursion\obj\Debug\net10.0\PowerInRecursion.dll
+C:\Users\mdhanabalan\Videos\Striver\PowerInRecursion\PowerInRecursion\obj\Debug\net10.0\refint\PowerInRecursion.dll
+C:\Users\mdhanabalan\Videos\Striver\PowerInRecursion\PowerInRecursion\obj\Debug\net10.0\PowerInRecursion.pdb
+C:\Users\mdhanabalan\Videos\Striver\PowerInRecursion\PowerInRecursion\obj\Debug\net10.0\PowerInRecursion.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\PowerInRecursion\PowerInRecursion\obj\Debug\net10.0\ref\PowerInRecursion.dll

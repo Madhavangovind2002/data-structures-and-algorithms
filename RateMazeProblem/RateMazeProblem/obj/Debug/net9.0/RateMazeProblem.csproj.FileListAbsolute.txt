@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\RateMazeProblem\RateMazeProblem\bin\Debug\net9.0\RateMazeProblem.exe
+C:\Users\mdhanabalan\Videos\Striver\RateMazeProblem\RateMazeProblem\bin\Debug\net9.0\RateMazeProblem.deps.json
+C:\Users\mdhanabalan\Videos\Striver\RateMazeProblem\RateMazeProblem\bin\Debug\net9.0\RateMazeProblem.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\RateMazeProblem\RateMazeProblem\bin\Debug\net9.0\RateMazeProblem.dll
+C:\Users\mdhanabalan\Videos\Striver\RateMazeProblem\RateMazeProblem\bin\Debug\net9.0\RateMazeProblem.pdb
+C:\Users\mdhanabalan\Videos\Striver\RateMazeProblem\RateMazeProblem\obj\Debug\net9.0\RateMazeProblem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\RateMazeProblem\RateMazeProblem\obj\Debug\net9.0\RateMazeProblem.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\RateMazeProblem\RateMazeProblem\obj\Debug\net9.0\RateMazeProblem.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\RateMazeProblem\RateMazeProblem\obj\Debug\net9.0\RateMazeProblem.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\RateMazeProblem\RateMazeProblem\obj\Debug\net9.0\RateMazeProblem.dll
+C:\Users\mdhanabalan\Videos\Striver\RateMazeProblem\RateMazeProblem\obj\Debug\net9.0\refint\RateMazeProblem.dll
+C:\Users\mdhanabalan\Videos\Striver\RateMazeProblem\RateMazeProblem\obj\Debug\net9.0\RateMazeProblem.pdb
+C:\Users\mdhanabalan\Videos\Striver\RateMazeProblem\RateMazeProblem\obj\Debug\net9.0\RateMazeProblem.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\RateMazeProblem\RateMazeProblem\obj\Debug\net9.0\ref\RateMazeProblem.dll

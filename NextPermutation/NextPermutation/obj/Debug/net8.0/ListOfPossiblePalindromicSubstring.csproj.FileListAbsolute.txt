@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\NextPermutation\NextPermutation\bin\Debug\net8.0\ListOfPossiblePalindromicSubstring.exe
+C:\Users\mdhanabalan\Videos\Striver\NextPermutation\NextPermutation\bin\Debug\net8.0\ListOfPossiblePalindromicSubstring.deps.json
+C:\Users\mdhanabalan\Videos\Striver\NextPermutation\NextPermutation\bin\Debug\net8.0\ListOfPossiblePalindromicSubstring.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\NextPermutation\NextPermutation\bin\Debug\net8.0\ListOfPossiblePalindromicSubstring.dll
+C:\Users\mdhanabalan\Videos\Striver\NextPermutation\NextPermutation\bin\Debug\net8.0\ListOfPossiblePalindromicSubstring.pdb
+C:\Users\mdhanabalan\Videos\Striver\NextPermutation\NextPermutation\obj\Debug\net8.0\ListOfPossiblePalindromicSubstring.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\NextPermutation\NextPermutation\obj\Debug\net8.0\ListOfPossiblePalindromicSubstring.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\NextPermutation\NextPermutation\obj\Debug\net8.0\ListOfPossiblePalindromicSubstring.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\NextPermutation\NextPermutation\obj\Debug\net8.0\ListOfPossiblePalindromicSubstring.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\NextPermutation\NextPermutation\obj\Debug\net8.0\ListOfPossiblePalindromicSubstring.dll
+C:\Users\mdhanabalan\Videos\Striver\NextPermutation\NextPermutation\obj\Debug\net8.0\refint\ListOfPossiblePalindromicSubstring.dll
+C:\Users\mdhanabalan\Videos\Striver\NextPermutation\NextPermutation\obj\Debug\net8.0\ListOfPossiblePalindromicSubstring.pdb
+C:\Users\mdhanabalan\Videos\Striver\NextPermutation\NextPermutation\obj\Debug\net8.0\ListOfPossiblePalindromicSubstring.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\NextPermutation\NextPermutation\obj\Debug\net8.0\ref\ListOfPossiblePalindromicSubstring.dll

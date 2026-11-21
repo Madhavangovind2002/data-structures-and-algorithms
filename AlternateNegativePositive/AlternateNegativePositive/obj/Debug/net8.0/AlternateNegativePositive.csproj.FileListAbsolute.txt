@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\AlternateNegativePositive\AlternateNegativePositive\bin\Debug\net8.0\AlternateNegativePositive.exe
+C:\Users\mdhanabalan\Videos\Striver\AlternateNegativePositive\AlternateNegativePositive\bin\Debug\net8.0\AlternateNegativePositive.deps.json
+C:\Users\mdhanabalan\Videos\Striver\AlternateNegativePositive\AlternateNegativePositive\bin\Debug\net8.0\AlternateNegativePositive.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\AlternateNegativePositive\AlternateNegativePositive\bin\Debug\net8.0\AlternateNegativePositive.dll
+C:\Users\mdhanabalan\Videos\Striver\AlternateNegativePositive\AlternateNegativePositive\bin\Debug\net8.0\AlternateNegativePositive.pdb
+C:\Users\mdhanabalan\Videos\Striver\AlternateNegativePositive\AlternateNegativePositive\obj\Debug\net8.0\AlternateNegativePositive.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\AlternateNegativePositive\AlternateNegativePositive\obj\Debug\net8.0\AlternateNegativePositive.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\AlternateNegativePositive\AlternateNegativePositive\obj\Debug\net8.0\AlternateNegativePositive.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\AlternateNegativePositive\AlternateNegativePositive\obj\Debug\net8.0\AlternateNegativePositive.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\AlternateNegativePositive\AlternateNegativePositive\obj\Debug\net8.0\AlternateNegativePositive.dll
+C:\Users\mdhanabalan\Videos\Striver\AlternateNegativePositive\AlternateNegativePositive\obj\Debug\net8.0\refint\AlternateNegativePositive.dll
+C:\Users\mdhanabalan\Videos\Striver\AlternateNegativePositive\AlternateNegativePositive\obj\Debug\net8.0\AlternateNegativePositive.pdb
+C:\Users\mdhanabalan\Videos\Striver\AlternateNegativePositive\AlternateNegativePositive\obj\Debug\net8.0\AlternateNegativePositive.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\AlternateNegativePositive\AlternateNegativePositive\obj\Debug\net8.0\ref\AlternateNegativePositive.dll

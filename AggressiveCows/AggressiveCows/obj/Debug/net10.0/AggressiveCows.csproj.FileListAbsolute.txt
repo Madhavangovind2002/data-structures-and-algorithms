@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\AggressiveCows\AggressiveCows\bin\Debug\net10.0\AggressiveCows.exe
+C:\Users\mdhanabalan\Videos\Striver\AggressiveCows\AggressiveCows\bin\Debug\net10.0\AggressiveCows.deps.json
+C:\Users\mdhanabalan\Videos\Striver\AggressiveCows\AggressiveCows\bin\Debug\net10.0\AggressiveCows.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\AggressiveCows\AggressiveCows\bin\Debug\net10.0\AggressiveCows.dll
+C:\Users\mdhanabalan\Videos\Striver\AggressiveCows\AggressiveCows\bin\Debug\net10.0\AggressiveCows.pdb
+C:\Users\mdhanabalan\Videos\Striver\AggressiveCows\AggressiveCows\obj\Debug\net10.0\AggressiveCows.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\AggressiveCows\AggressiveCows\obj\Debug\net10.0\AggressiveCows.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\AggressiveCows\AggressiveCows\obj\Debug\net10.0\AggressiveCows.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\AggressiveCows\AggressiveCows\obj\Debug\net10.0\AggressiveCows.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\AggressiveCows\AggressiveCows\obj\Debug\net10.0\AggressiveCows.dll
+C:\Users\mdhanabalan\Videos\Striver\AggressiveCows\AggressiveCows\obj\Debug\net10.0\refint\AggressiveCows.dll
+C:\Users\mdhanabalan\Videos\Striver\AggressiveCows\AggressiveCows\obj\Debug\net10.0\AggressiveCows.pdb
+C:\Users\mdhanabalan\Videos\Striver\AggressiveCows\AggressiveCows\obj\Debug\net10.0\AggressiveCows.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\AggressiveCows\AggressiveCows\obj\Debug\net10.0\ref\AggressiveCows.dll

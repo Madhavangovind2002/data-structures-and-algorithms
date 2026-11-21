@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "BinaryValuesWithNoConsecutive1/1.0.0": {
+        "runtime": {
+          "BinaryValuesWithNoConsecutive1.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BinaryValuesWithNoConsecutive1/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

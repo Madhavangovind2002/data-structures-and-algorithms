@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\MoveZerosToLeft\MoveZerosToLeft\bin\Debug\net8.0\MoveZerosToLast.exe
+C:\Users\mdhanabalan\Videos\Striver\MoveZerosToLeft\MoveZerosToLeft\bin\Debug\net8.0\MoveZerosToLast.deps.json
+C:\Users\mdhanabalan\Videos\Striver\MoveZerosToLeft\MoveZerosToLeft\bin\Debug\net8.0\MoveZerosToLast.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\MoveZerosToLeft\MoveZerosToLeft\bin\Debug\net8.0\MoveZerosToLast.dll
+C:\Users\mdhanabalan\Videos\Striver\MoveZerosToLeft\MoveZerosToLeft\bin\Debug\net8.0\MoveZerosToLast.pdb
+C:\Users\mdhanabalan\Videos\Striver\MoveZerosToLeft\MoveZerosToLeft\obj\Debug\net8.0\MoveZerosToLast.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\MoveZerosToLeft\MoveZerosToLeft\obj\Debug\net8.0\MoveZerosToLast.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\MoveZerosToLeft\MoveZerosToLeft\obj\Debug\net8.0\MoveZerosToLast.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\MoveZerosToLeft\MoveZerosToLeft\obj\Debug\net8.0\MoveZerosToLast.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\MoveZerosToLeft\MoveZerosToLeft\obj\Debug\net8.0\MoveZerosToLast.dll
+C:\Users\mdhanabalan\Videos\Striver\MoveZerosToLeft\MoveZerosToLeft\obj\Debug\net8.0\refint\MoveZerosToLast.dll
+C:\Users\mdhanabalan\Videos\Striver\MoveZerosToLeft\MoveZerosToLeft\obj\Debug\net8.0\MoveZerosToLast.pdb
+C:\Users\mdhanabalan\Videos\Striver\MoveZerosToLeft\MoveZerosToLeft\obj\Debug\net8.0\MoveZerosToLast.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\MoveZerosToLeft\MoveZerosToLeft\obj\Debug\net8.0\ref\MoveZerosToLast.dll

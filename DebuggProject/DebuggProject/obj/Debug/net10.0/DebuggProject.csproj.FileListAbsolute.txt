@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\DebuggProject\DebuggProject\bin\Debug\net10.0\DebuggProject.exe
+C:\Users\mdhanabalan\Videos\Striver\DebuggProject\DebuggProject\bin\Debug\net10.0\DebuggProject.deps.json
+C:\Users\mdhanabalan\Videos\Striver\DebuggProject\DebuggProject\bin\Debug\net10.0\DebuggProject.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\DebuggProject\DebuggProject\bin\Debug\net10.0\DebuggProject.dll
+C:\Users\mdhanabalan\Videos\Striver\DebuggProject\DebuggProject\bin\Debug\net10.0\DebuggProject.pdb
+C:\Users\mdhanabalan\Videos\Striver\DebuggProject\DebuggProject\obj\Debug\net10.0\DebuggProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\DebuggProject\DebuggProject\obj\Debug\net10.0\DebuggProject.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\DebuggProject\DebuggProject\obj\Debug\net10.0\DebuggProject.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\DebuggProject\DebuggProject\obj\Debug\net10.0\DebuggProject.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\DebuggProject\DebuggProject\obj\Debug\net10.0\DebuggProject.dll
+C:\Users\mdhanabalan\Videos\Striver\DebuggProject\DebuggProject\obj\Debug\net10.0\refint\DebuggProject.dll
+C:\Users\mdhanabalan\Videos\Striver\DebuggProject\DebuggProject\obj\Debug\net10.0\DebuggProject.pdb
+C:\Users\mdhanabalan\Videos\Striver\DebuggProject\DebuggProject\obj\Debug\net10.0\DebuggProject.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\DebuggProject\DebuggProject\obj\Debug\net10.0\ref\DebuggProject.dll

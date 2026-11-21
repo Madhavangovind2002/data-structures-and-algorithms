@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\AllocateMinimumPages\AllocateMinimumPages\bin\Debug\net10.0\AllocateMinimumPages.exe
+C:\Users\mdhanabalan\Videos\Striver\AllocateMinimumPages\AllocateMinimumPages\bin\Debug\net10.0\AllocateMinimumPages.deps.json
+C:\Users\mdhanabalan\Videos\Striver\AllocateMinimumPages\AllocateMinimumPages\bin\Debug\net10.0\AllocateMinimumPages.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\AllocateMinimumPages\AllocateMinimumPages\bin\Debug\net10.0\AllocateMinimumPages.dll
+C:\Users\mdhanabalan\Videos\Striver\AllocateMinimumPages\AllocateMinimumPages\bin\Debug\net10.0\AllocateMinimumPages.pdb
+C:\Users\mdhanabalan\Videos\Striver\AllocateMinimumPages\AllocateMinimumPages\obj\Debug\net10.0\AllocateMinimumPages.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\AllocateMinimumPages\AllocateMinimumPages\obj\Debug\net10.0\AllocateMinimumPages.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\AllocateMinimumPages\AllocateMinimumPages\obj\Debug\net10.0\AllocateMinimumPages.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\AllocateMinimumPages\AllocateMinimumPages\obj\Debug\net10.0\AllocateMinimumPages.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\AllocateMinimumPages\AllocateMinimumPages\obj\Debug\net10.0\AllocateMinimumPages.dll
+C:\Users\mdhanabalan\Videos\Striver\AllocateMinimumPages\AllocateMinimumPages\obj\Debug\net10.0\refint\AllocateMinimumPages.dll
+C:\Users\mdhanabalan\Videos\Striver\AllocateMinimumPages\AllocateMinimumPages\obj\Debug\net10.0\AllocateMinimumPages.pdb
+C:\Users\mdhanabalan\Videos\Striver\AllocateMinimumPages\AllocateMinimumPages\obj\Debug\net10.0\AllocateMinimumPages.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\AllocateMinimumPages\AllocateMinimumPages\obj\Debug\net10.0\ref\AllocateMinimumPages.dll

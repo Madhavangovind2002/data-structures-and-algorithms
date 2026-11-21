@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\IterativeInOrderTraversal\IterativeInOrderTraversal\bin\Debug\net10.0\IterativeInOrderTraversal.exe
+C:\Users\mdhanabalan\Videos\Striver\IterativeInOrderTraversal\IterativeInOrderTraversal\bin\Debug\net10.0\IterativeInOrderTraversal.deps.json
+C:\Users\mdhanabalan\Videos\Striver\IterativeInOrderTraversal\IterativeInOrderTraversal\bin\Debug\net10.0\IterativeInOrderTraversal.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\IterativeInOrderTraversal\IterativeInOrderTraversal\bin\Debug\net10.0\IterativeInOrderTraversal.dll
+C:\Users\mdhanabalan\Videos\Striver\IterativeInOrderTraversal\IterativeInOrderTraversal\bin\Debug\net10.0\IterativeInOrderTraversal.pdb
+C:\Users\mdhanabalan\Videos\Striver\IterativeInOrderTraversal\IterativeInOrderTraversal\obj\Debug\net10.0\IterativeInOrderTraversal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\IterativeInOrderTraversal\IterativeInOrderTraversal\obj\Debug\net10.0\IterativeInOrderTraversal.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\IterativeInOrderTraversal\IterativeInOrderTraversal\obj\Debug\net10.0\IterativeInOrderTraversal.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\IterativeInOrderTraversal\IterativeInOrderTraversal\obj\Debug\net10.0\IterativeInOrderTraversal.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\IterativeInOrderTraversal\IterativeInOrderTraversal\obj\Debug\net10.0\IterativeInOrderTraversal.dll
+C:\Users\mdhanabalan\Videos\Striver\IterativeInOrderTraversal\IterativeInOrderTraversal\obj\Debug\net10.0\refint\IterativeInOrderTraversal.dll
+C:\Users\mdhanabalan\Videos\Striver\IterativeInOrderTraversal\IterativeInOrderTraversal\obj\Debug\net10.0\IterativeInOrderTraversal.pdb
+C:\Users\mdhanabalan\Videos\Striver\IterativeInOrderTraversal\IterativeInOrderTraversal\obj\Debug\net10.0\IterativeInOrderTraversal.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\IterativeInOrderTraversal\IterativeInOrderTraversal\obj\Debug\net10.0\ref\IterativeInOrderTraversal.dll

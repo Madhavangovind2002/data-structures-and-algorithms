@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\ReversalAlgorithm\ReversalAlgorithm\bin\Debug\net8.0\ReversalAlgorithm.exe
+C:\Users\mdhanabalan\Videos\Striver\ReversalAlgorithm\ReversalAlgorithm\bin\Debug\net8.0\ReversalAlgorithm.deps.json
+C:\Users\mdhanabalan\Videos\Striver\ReversalAlgorithm\ReversalAlgorithm\bin\Debug\net8.0\ReversalAlgorithm.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\ReversalAlgorithm\ReversalAlgorithm\bin\Debug\net8.0\ReversalAlgorithm.dll
+C:\Users\mdhanabalan\Videos\Striver\ReversalAlgorithm\ReversalAlgorithm\bin\Debug\net8.0\ReversalAlgorithm.pdb
+C:\Users\mdhanabalan\Videos\Striver\ReversalAlgorithm\ReversalAlgorithm\obj\Debug\net8.0\ReversalAlgorithm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\ReversalAlgorithm\ReversalAlgorithm\obj\Debug\net8.0\ReversalAlgorithm.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\ReversalAlgorithm\ReversalAlgorithm\obj\Debug\net8.0\ReversalAlgorithm.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\ReversalAlgorithm\ReversalAlgorithm\obj\Debug\net8.0\ReversalAlgorithm.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\ReversalAlgorithm\ReversalAlgorithm\obj\Debug\net8.0\ReversalAlgorithm.dll
+C:\Users\mdhanabalan\Videos\Striver\ReversalAlgorithm\ReversalAlgorithm\obj\Debug\net8.0\refint\ReversalAlgorithm.dll
+C:\Users\mdhanabalan\Videos\Striver\ReversalAlgorithm\ReversalAlgorithm\obj\Debug\net8.0\ReversalAlgorithm.pdb
+C:\Users\mdhanabalan\Videos\Striver\ReversalAlgorithm\ReversalAlgorithm\obj\Debug\net8.0\ReversalAlgorithm.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\ReversalAlgorithm\ReversalAlgorithm\obj\Debug\net8.0\ref\ReversalAlgorithm.dll

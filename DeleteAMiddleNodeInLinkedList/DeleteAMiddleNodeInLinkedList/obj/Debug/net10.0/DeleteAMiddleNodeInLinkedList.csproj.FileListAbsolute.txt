@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\DeleteAMiddleNodeInLinkedList\DeleteAMiddleNodeInLinkedList\bin\Debug\net10.0\DeleteAMiddleNodeInLinkedList.exe
+C:\Users\mdhanabalan\Videos\Striver\DeleteAMiddleNodeInLinkedList\DeleteAMiddleNodeInLinkedList\bin\Debug\net10.0\DeleteAMiddleNodeInLinkedList.deps.json
+C:\Users\mdhanabalan\Videos\Striver\DeleteAMiddleNodeInLinkedList\DeleteAMiddleNodeInLinkedList\bin\Debug\net10.0\DeleteAMiddleNodeInLinkedList.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\DeleteAMiddleNodeInLinkedList\DeleteAMiddleNodeInLinkedList\bin\Debug\net10.0\DeleteAMiddleNodeInLinkedList.dll
+C:\Users\mdhanabalan\Videos\Striver\DeleteAMiddleNodeInLinkedList\DeleteAMiddleNodeInLinkedList\bin\Debug\net10.0\DeleteAMiddleNodeInLinkedList.pdb
+C:\Users\mdhanabalan\Videos\Striver\DeleteAMiddleNodeInLinkedList\DeleteAMiddleNodeInLinkedList\obj\Debug\net10.0\DeleteAMiddleNodeInLinkedList.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\DeleteAMiddleNodeInLinkedList\DeleteAMiddleNodeInLinkedList\obj\Debug\net10.0\DeleteAMiddleNodeInLinkedList.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\DeleteAMiddleNodeInLinkedList\DeleteAMiddleNodeInLinkedList\obj\Debug\net10.0\DeleteAMiddleNodeInLinkedList.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\DeleteAMiddleNodeInLinkedList\DeleteAMiddleNodeInLinkedList\obj\Debug\net10.0\DeleteAMiddleNodeInLinkedList.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\DeleteAMiddleNodeInLinkedList\DeleteAMiddleNodeInLinkedList\obj\Debug\net10.0\DeleteAMiddleNodeInLinkedList.dll
+C:\Users\mdhanabalan\Videos\Striver\DeleteAMiddleNodeInLinkedList\DeleteAMiddleNodeInLinkedList\obj\Debug\net10.0\refint\DeleteAMiddleNodeInLinkedList.dll
+C:\Users\mdhanabalan\Videos\Striver\DeleteAMiddleNodeInLinkedList\DeleteAMiddleNodeInLinkedList\obj\Debug\net10.0\DeleteAMiddleNodeInLinkedList.pdb
+C:\Users\mdhanabalan\Videos\Striver\DeleteAMiddleNodeInLinkedList\DeleteAMiddleNodeInLinkedList\obj\Debug\net10.0\DeleteAMiddleNodeInLinkedList.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\DeleteAMiddleNodeInLinkedList\DeleteAMiddleNodeInLinkedList\obj\Debug\net10.0\ref\DeleteAMiddleNodeInLinkedList.dll

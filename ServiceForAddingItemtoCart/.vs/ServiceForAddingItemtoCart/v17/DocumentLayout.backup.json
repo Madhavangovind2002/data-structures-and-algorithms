@@ -1,0 +1,237 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mdhanabalan\\Videos\\Striver\\ServiceForAddingItemtoCart\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{38387CB1-FE41-4B9E-A4F4-28D5C5A2027C}|ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart.csproj|c:\\users\\mdhanabalan\\videos\\striver\\serviceforaddingitemtocart\\serviceforaddingitemtocart\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38387CB1-FE41-4B9E-A4F4-28D5C5A2027C}|ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart.csproj|solutionrelative:serviceforaddingitemtocart\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38387CB1-FE41-4B9E-A4F4-28D5C5A2027C}|ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart.csproj|c:\\users\\mdhanabalan\\videos\\striver\\serviceforaddingitemtocart\\serviceforaddingitemtocart\\helpers\\itemgetter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38387CB1-FE41-4B9E-A4F4-28D5C5A2027C}|ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart.csproj|solutionrelative:serviceforaddingitemtocart\\helpers\\itemgetter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38387CB1-FE41-4B9E-A4F4-28D5C5A2027C}|ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart.csproj|c:\\users\\mdhanabalan\\videos\\striver\\serviceforaddingitemtocart\\serviceforaddingitemtocart\\message producer\\itemmessageproducer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38387CB1-FE41-4B9E-A4F4-28D5C5A2027C}|ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart.csproj|solutionrelative:serviceforaddingitemtocart\\message producer\\itemmessageproducer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38387CB1-FE41-4B9E-A4F4-28D5C5A2027C}|ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart.csproj|c:\\users\\mdhanabalan\\videos\\striver\\serviceforaddingitemtocart\\serviceforaddingitemtocart\\kafka\\kafkamessageproducer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38387CB1-FE41-4B9E-A4F4-28D5C5A2027C}|ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart.csproj|solutionrelative:serviceforaddingitemtocart\\kafka\\kafkamessageproducer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38387CB1-FE41-4B9E-A4F4-28D5C5A2027C}|ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart.csproj|c:\\users\\mdhanabalan\\videos\\striver\\serviceforaddingitemtocart\\serviceforaddingitemtocart\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{38387CB1-FE41-4B9E-A4F4-28D5C5A2027C}|ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart.csproj|solutionrelative:serviceforaddingitemtocart\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38387CB1-FE41-4B9E-A4F4-28D5C5A2027C}|ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart.csproj|c:\\users\\mdhanabalan\\videos\\striver\\serviceforaddingitemtocart\\serviceforaddingitemtocart\\helpers\\serviceextesnion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38387CB1-FE41-4B9E-A4F4-28D5C5A2027C}|ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart.csproj|solutionrelative:serviceforaddingitemtocart\\helpers\\serviceextesnion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38387CB1-FE41-4B9E-A4F4-28D5C5A2027C}|ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart.csproj|c:\\users\\mdhanabalan\\videos\\striver\\serviceforaddingitemtocart\\serviceforaddingitemtocart\\serviceforaddingitemtocart.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{38387CB1-FE41-4B9E-A4F4-28D5C5A2027C}|ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart.csproj|solutionrelative:serviceforaddingitemtocart\\serviceforaddingitemtocart.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38387CB1-FE41-4B9E-A4F4-28D5C5A2027C}|ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart.csproj|c:\\users\\mdhanabalan\\videos\\striver\\serviceforaddingitemtocart\\serviceforaddingitemtocart\\models\\itemtoaddincart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38387CB1-FE41-4B9E-A4F4-28D5C5A2027C}|ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart.csproj|solutionrelative:serviceforaddingitemtocart\\models\\itemtoaddincart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 375,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{605322a2-17ae-43f4-b60f-766556e46c87}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0504ff91-9d61-11d0-a794-00a0c9110051}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{f2e84780-2af1-11d1-a7fa-00a0c9110051}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{4a18f9d0-b838-11d0-93eb-00a0c90f2734}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{90243340-bd7a-11d0-93ef-00a0c90f2734}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ItemGetter.cs",
+              "DocumentMoniker": "C:\\Users\\mdhanabalan\\Videos\\Striver\\ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart\\Helpers\\ItemGetter.cs",
+              "RelativeDocumentMoniker": "ServiceForAddingItemtoCart\\Helpers\\ItemGetter.cs",
+              "ToolTip": "C:\\Users\\mdhanabalan\\Videos\\Striver\\ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart\\Helpers\\ItemGetter.cs",
+              "RelativeToolTip": "ServiceForAddingItemtoCart\\Helpers\\ItemGetter.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAArwCUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T05:27:44.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ItemMessageProducer.cs",
+              "DocumentMoniker": "C:\\Users\\mdhanabalan\\Videos\\Striver\\ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart\\Message Producer\\ItemMessageProducer.cs",
+              "RelativeDocumentMoniker": "ServiceForAddingItemtoCart\\Message Producer\\ItemMessageProducer.cs",
+              "ToolTip": "C:\\Users\\mdhanabalan\\Videos\\Striver\\ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart\\Message Producer\\ItemMessageProducer.cs",
+              "RelativeToolTip": "ServiceForAddingItemtoCart\\Message Producer\\ItemMessageProducer.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwCgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T06:58:20.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mdhanabalan\\Videos\\Striver\\ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart\\Program.cs",
+              "RelativeDocumentMoniker": "ServiceForAddingItemtoCart\\Program.cs",
+              "ToolTip": "C:\\Users\\mdhanabalan\\Videos\\Striver\\ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart\\Program.cs",
+              "RelativeToolTip": "ServiceForAddingItemtoCart\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T11:19:29.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\mdhanabalan\\Videos\\Striver\\ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart\\appsettings.json",
+              "RelativeDocumentMoniker": "ServiceForAddingItemtoCart\\appsettings.json",
+              "ToolTip": "C:\\Users\\mdhanabalan\\Videos\\Striver\\ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart\\appsettings.json",
+              "RelativeToolTip": "ServiceForAddingItemtoCart\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-21T03:50:12.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "KafkaMessageProducer.cs",
+              "DocumentMoniker": "C:\\Users\\mdhanabalan\\Videos\\Striver\\ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart\\Kafka\\KafkaMessageProducer.cs",
+              "RelativeDocumentMoniker": "ServiceForAddingItemtoCart\\Kafka\\KafkaMessageProducer.cs",
+              "ToolTip": "C:\\Users\\mdhanabalan\\Videos\\Striver\\ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart\\Kafka\\KafkaMessageProducer.cs",
+              "RelativeToolTip": "ServiceForAddingItemtoCart\\Kafka\\KafkaMessageProducer.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAIA8wBwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T04:09:19.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ServiceExtesnion.cs",
+              "DocumentMoniker": "C:\\Users\\mdhanabalan\\Videos\\Striver\\ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart\\Helpers\\ServiceExtesnion.cs",
+              "RelativeDocumentMoniker": "ServiceForAddingItemtoCart\\Helpers\\ServiceExtesnion.cs",
+              "ToolTip": "C:\\Users\\mdhanabalan\\Videos\\Striver\\ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart\\Helpers\\ServiceExtesnion.cs",
+              "RelativeToolTip": "ServiceForAddingItemtoCart\\Helpers\\ServiceExtesnion.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAlwBEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T04:24:06.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ServiceForAddingItemtoCart",
+              "DocumentMoniker": "C:\\Users\\mdhanabalan\\Videos\\Striver\\ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart.csproj",
+              "RelativeDocumentMoniker": "ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart.csproj",
+              "ToolTip": "C:\\Users\\mdhanabalan\\Videos\\Striver\\ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart.csproj",
+              "RelativeToolTip": "ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart.csproj",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-21T06:53:01.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ItemToAddInCart.cs",
+              "DocumentMoniker": "C:\\Users\\mdhanabalan\\Videos\\Striver\\ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart\\Models\\ItemToAddInCart.cs",
+              "RelativeDocumentMoniker": "ServiceForAddingItemtoCart\\Models\\ItemToAddInCart.cs",
+              "ToolTip": "C:\\Users\\mdhanabalan\\Videos\\Striver\\ServiceForAddingItemtoCart\\ServiceForAddingItemtoCart\\Models\\ItemToAddInCart.cs",
+              "RelativeToolTip": "ServiceForAddingItemtoCart\\Models\\ItemToAddInCart.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAApwAwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T06:37:57.56Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 187,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{ca8cc5c7-0231-406a-95cd-aa5ed6ac0190}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{5a4e9529-b6a0-46b5-be4f-0f0b239bc0eb}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

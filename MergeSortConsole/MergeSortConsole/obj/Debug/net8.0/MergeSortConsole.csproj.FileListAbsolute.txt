@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\MergeSortConsole\MergeSortConsole\bin\Debug\net8.0\MergeSortConsole.exe
+C:\Users\mdhanabalan\Videos\Striver\MergeSortConsole\MergeSortConsole\bin\Debug\net8.0\MergeSortConsole.deps.json
+C:\Users\mdhanabalan\Videos\Striver\MergeSortConsole\MergeSortConsole\bin\Debug\net8.0\MergeSortConsole.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\MergeSortConsole\MergeSortConsole\bin\Debug\net8.0\MergeSortConsole.dll
+C:\Users\mdhanabalan\Videos\Striver\MergeSortConsole\MergeSortConsole\bin\Debug\net8.0\MergeSortConsole.pdb
+C:\Users\mdhanabalan\Videos\Striver\MergeSortConsole\MergeSortConsole\obj\Debug\net8.0\MergeSortConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\MergeSortConsole\MergeSortConsole\obj\Debug\net8.0\MergeSortConsole.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\MergeSortConsole\MergeSortConsole\obj\Debug\net8.0\MergeSortConsole.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\MergeSortConsole\MergeSortConsole\obj\Debug\net8.0\MergeSortConsole.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\MergeSortConsole\MergeSortConsole\obj\Debug\net8.0\MergeSortConsole.dll
+C:\Users\mdhanabalan\Videos\Striver\MergeSortConsole\MergeSortConsole\obj\Debug\net8.0\refint\MergeSortConsole.dll
+C:\Users\mdhanabalan\Videos\Striver\MergeSortConsole\MergeSortConsole\obj\Debug\net8.0\MergeSortConsole.pdb
+C:\Users\mdhanabalan\Videos\Striver\MergeSortConsole\MergeSortConsole\obj\Debug\net8.0\MergeSortConsole.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\MergeSortConsole\MergeSortConsole\obj\Debug\net8.0\ref\MergeSortConsole.dll

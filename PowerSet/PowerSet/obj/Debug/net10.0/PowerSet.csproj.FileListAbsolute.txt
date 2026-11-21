@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\PowerSet\PowerSet\bin\Debug\net10.0\PowerSet.exe
+C:\Users\mdhanabalan\Videos\Striver\PowerSet\PowerSet\bin\Debug\net10.0\PowerSet.deps.json
+C:\Users\mdhanabalan\Videos\Striver\PowerSet\PowerSet\bin\Debug\net10.0\PowerSet.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\PowerSet\PowerSet\bin\Debug\net10.0\PowerSet.dll
+C:\Users\mdhanabalan\Videos\Striver\PowerSet\PowerSet\bin\Debug\net10.0\PowerSet.pdb
+C:\Users\mdhanabalan\Videos\Striver\PowerSet\PowerSet\obj\Debug\net10.0\PowerSet.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\PowerSet\PowerSet\obj\Debug\net10.0\PowerSet.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\PowerSet\PowerSet\obj\Debug\net10.0\PowerSet.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\PowerSet\PowerSet\obj\Debug\net10.0\PowerSet.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\PowerSet\PowerSet\obj\Debug\net10.0\PowerSet.dll
+C:\Users\mdhanabalan\Videos\Striver\PowerSet\PowerSet\obj\Debug\net10.0\refint\PowerSet.dll
+C:\Users\mdhanabalan\Videos\Striver\PowerSet\PowerSet\obj\Debug\net10.0\PowerSet.pdb
+C:\Users\mdhanabalan\Videos\Striver\PowerSet\PowerSet\obj\Debug\net10.0\PowerSet.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\PowerSet\PowerSet\obj\Debug\net10.0\ref\PowerSet.dll

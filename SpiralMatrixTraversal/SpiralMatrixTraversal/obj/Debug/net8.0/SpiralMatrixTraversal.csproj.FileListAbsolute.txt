@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\SpiralMatrixTraversal\SpiralMatrixTraversal\bin\Debug\net8.0\SpiralMatrixTraversal.exe
+C:\Users\mdhanabalan\Videos\Striver\SpiralMatrixTraversal\SpiralMatrixTraversal\bin\Debug\net8.0\SpiralMatrixTraversal.deps.json
+C:\Users\mdhanabalan\Videos\Striver\SpiralMatrixTraversal\SpiralMatrixTraversal\bin\Debug\net8.0\SpiralMatrixTraversal.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\SpiralMatrixTraversal\SpiralMatrixTraversal\bin\Debug\net8.0\SpiralMatrixTraversal.dll
+C:\Users\mdhanabalan\Videos\Striver\SpiralMatrixTraversal\SpiralMatrixTraversal\bin\Debug\net8.0\SpiralMatrixTraversal.pdb
+C:\Users\mdhanabalan\Videos\Striver\SpiralMatrixTraversal\SpiralMatrixTraversal\obj\Debug\net8.0\SpiralMatrixTraversal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\SpiralMatrixTraversal\SpiralMatrixTraversal\obj\Debug\net8.0\SpiralMatrixTraversal.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\SpiralMatrixTraversal\SpiralMatrixTraversal\obj\Debug\net8.0\SpiralMatrixTraversal.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\SpiralMatrixTraversal\SpiralMatrixTraversal\obj\Debug\net8.0\SpiralMatrixTraversal.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\SpiralMatrixTraversal\SpiralMatrixTraversal\obj\Debug\net8.0\SpiralMatrixTraversal.dll
+C:\Users\mdhanabalan\Videos\Striver\SpiralMatrixTraversal\SpiralMatrixTraversal\obj\Debug\net8.0\refint\SpiralMatrixTraversal.dll
+C:\Users\mdhanabalan\Videos\Striver\SpiralMatrixTraversal\SpiralMatrixTraversal\obj\Debug\net8.0\SpiralMatrixTraversal.pdb
+C:\Users\mdhanabalan\Videos\Striver\SpiralMatrixTraversal\SpiralMatrixTraversal\obj\Debug\net8.0\SpiralMatrixTraversal.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\SpiralMatrixTraversal\SpiralMatrixTraversal\obj\Debug\net8.0\ref\SpiralMatrixTraversal.dll

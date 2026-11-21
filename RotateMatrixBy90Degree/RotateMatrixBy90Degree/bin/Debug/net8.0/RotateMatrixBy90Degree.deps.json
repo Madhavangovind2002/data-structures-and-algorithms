@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "RotateMatrixBy90Degree/1.0.0": {
+        "runtime": {
+          "RotateMatrixBy90Degree.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "RotateMatrixBy90Degree/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

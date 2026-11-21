@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\CombinationSet\CombinationSet\bin\Debug\net10.0\CombinationSet.exe
+C:\Users\mdhanabalan\Videos\Striver\CombinationSet\CombinationSet\bin\Debug\net10.0\CombinationSet.deps.json
+C:\Users\mdhanabalan\Videos\Striver\CombinationSet\CombinationSet\bin\Debug\net10.0\CombinationSet.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\CombinationSet\CombinationSet\bin\Debug\net10.0\CombinationSet.dll
+C:\Users\mdhanabalan\Videos\Striver\CombinationSet\CombinationSet\bin\Debug\net10.0\CombinationSet.pdb
+C:\Users\mdhanabalan\Videos\Striver\CombinationSet\CombinationSet\obj\Debug\net10.0\CombinationSet.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\CombinationSet\CombinationSet\obj\Debug\net10.0\CombinationSet.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\CombinationSet\CombinationSet\obj\Debug\net10.0\CombinationSet.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\CombinationSet\CombinationSet\obj\Debug\net10.0\CombinationSet.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\CombinationSet\CombinationSet\obj\Debug\net10.0\CombinationSet.dll
+C:\Users\mdhanabalan\Videos\Striver\CombinationSet\CombinationSet\obj\Debug\net10.0\refint\CombinationSet.dll
+C:\Users\mdhanabalan\Videos\Striver\CombinationSet\CombinationSet\obj\Debug\net10.0\CombinationSet.pdb
+C:\Users\mdhanabalan\Videos\Striver\CombinationSet\CombinationSet\obj\Debug\net10.0\CombinationSet.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\CombinationSet\CombinationSet\obj\Debug\net10.0\ref\CombinationSet.dll

@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\StartingPointOfALoop\StartingPointOfALoop\bin\Debug\net10.0\StartingPointOfALoop.exe
+C:\Users\mdhanabalan\Videos\Striver\StartingPointOfALoop\StartingPointOfALoop\bin\Debug\net10.0\StartingPointOfALoop.deps.json
+C:\Users\mdhanabalan\Videos\Striver\StartingPointOfALoop\StartingPointOfALoop\bin\Debug\net10.0\StartingPointOfALoop.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\StartingPointOfALoop\StartingPointOfALoop\bin\Debug\net10.0\StartingPointOfALoop.dll
+C:\Users\mdhanabalan\Videos\Striver\StartingPointOfALoop\StartingPointOfALoop\bin\Debug\net10.0\StartingPointOfALoop.pdb
+C:\Users\mdhanabalan\Videos\Striver\StartingPointOfALoop\StartingPointOfALoop\obj\Debug\net10.0\StartingPointOfALoop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\StartingPointOfALoop\StartingPointOfALoop\obj\Debug\net10.0\StartingPointOfALoop.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\StartingPointOfALoop\StartingPointOfALoop\obj\Debug\net10.0\StartingPointOfALoop.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\StartingPointOfALoop\StartingPointOfALoop\obj\Debug\net10.0\StartingPointOfALoop.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\StartingPointOfALoop\StartingPointOfALoop\obj\Debug\net10.0\StartingPointOfALoop.dll
+C:\Users\mdhanabalan\Videos\Striver\StartingPointOfALoop\StartingPointOfALoop\obj\Debug\net10.0\refint\StartingPointOfALoop.dll
+C:\Users\mdhanabalan\Videos\Striver\StartingPointOfALoop\StartingPointOfALoop\obj\Debug\net10.0\StartingPointOfALoop.pdb
+C:\Users\mdhanabalan\Videos\Striver\StartingPointOfALoop\StartingPointOfALoop\obj\Debug\net10.0\StartingPointOfALoop.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\StartingPointOfALoop\StartingPointOfALoop\obj\Debug\net10.0\ref\StartingPointOfALoop.dll

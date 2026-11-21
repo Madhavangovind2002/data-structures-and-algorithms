@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\WordSearchProblem\WordSearchProblem\bin\Debug\net10.0\WordSearchProblem.exe
+C:\Users\mdhanabalan\Videos\Striver\WordSearchProblem\WordSearchProblem\bin\Debug\net10.0\WordSearchProblem.deps.json
+C:\Users\mdhanabalan\Videos\Striver\WordSearchProblem\WordSearchProblem\bin\Debug\net10.0\WordSearchProblem.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\WordSearchProblem\WordSearchProblem\bin\Debug\net10.0\WordSearchProblem.dll
+C:\Users\mdhanabalan\Videos\Striver\WordSearchProblem\WordSearchProblem\bin\Debug\net10.0\WordSearchProblem.pdb
+C:\Users\mdhanabalan\Videos\Striver\WordSearchProblem\WordSearchProblem\obj\Debug\net10.0\WordSearchProblem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\WordSearchProblem\WordSearchProblem\obj\Debug\net10.0\WordSearchProblem.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\WordSearchProblem\WordSearchProblem\obj\Debug\net10.0\WordSearchProblem.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\WordSearchProblem\WordSearchProblem\obj\Debug\net10.0\WordSearchProblem.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\WordSearchProblem\WordSearchProblem\obj\Debug\net10.0\WordSearchProblem.dll
+C:\Users\mdhanabalan\Videos\Striver\WordSearchProblem\WordSearchProblem\obj\Debug\net10.0\refint\WordSearchProblem.dll
+C:\Users\mdhanabalan\Videos\Striver\WordSearchProblem\WordSearchProblem\obj\Debug\net10.0\WordSearchProblem.pdb
+C:\Users\mdhanabalan\Videos\Striver\WordSearchProblem\WordSearchProblem\obj\Debug\net10.0\WordSearchProblem.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\WordSearchProblem\WordSearchProblem\obj\Debug\net10.0\ref\WordSearchProblem.dll

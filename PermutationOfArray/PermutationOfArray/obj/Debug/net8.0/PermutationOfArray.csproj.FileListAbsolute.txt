@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\PermutationOfArray\PermutationOfArray\bin\Debug\net8.0\PermutationOfArray.exe
+C:\Users\mdhanabalan\Videos\Striver\PermutationOfArray\PermutationOfArray\bin\Debug\net8.0\PermutationOfArray.deps.json
+C:\Users\mdhanabalan\Videos\Striver\PermutationOfArray\PermutationOfArray\bin\Debug\net8.0\PermutationOfArray.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\PermutationOfArray\PermutationOfArray\bin\Debug\net8.0\PermutationOfArray.dll
+C:\Users\mdhanabalan\Videos\Striver\PermutationOfArray\PermutationOfArray\bin\Debug\net8.0\PermutationOfArray.pdb
+C:\Users\mdhanabalan\Videos\Striver\PermutationOfArray\PermutationOfArray\obj\Debug\net8.0\PermutationOfArray.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\PermutationOfArray\PermutationOfArray\obj\Debug\net8.0\PermutationOfArray.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\PermutationOfArray\PermutationOfArray\obj\Debug\net8.0\PermutationOfArray.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\PermutationOfArray\PermutationOfArray\obj\Debug\net8.0\PermutationOfArray.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\PermutationOfArray\PermutationOfArray\obj\Debug\net8.0\PermutationOfArray.dll
+C:\Users\mdhanabalan\Videos\Striver\PermutationOfArray\PermutationOfArray\obj\Debug\net8.0\refint\PermutationOfArray.dll
+C:\Users\mdhanabalan\Videos\Striver\PermutationOfArray\PermutationOfArray\obj\Debug\net8.0\PermutationOfArray.pdb
+C:\Users\mdhanabalan\Videos\Striver\PermutationOfArray\PermutationOfArray\obj\Debug\net8.0\PermutationOfArray.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\PermutationOfArray\PermutationOfArray\obj\Debug\net8.0\ref\PermutationOfArray.dll

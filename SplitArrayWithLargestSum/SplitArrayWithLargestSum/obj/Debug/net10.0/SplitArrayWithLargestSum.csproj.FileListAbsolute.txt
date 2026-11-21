@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\SplitArrayWithLargestSum\SplitArrayWithLargestSum\bin\Debug\net10.0\SplitArrayWithLargestSum.exe
+C:\Users\mdhanabalan\Videos\Striver\SplitArrayWithLargestSum\SplitArrayWithLargestSum\bin\Debug\net10.0\SplitArrayWithLargestSum.deps.json
+C:\Users\mdhanabalan\Videos\Striver\SplitArrayWithLargestSum\SplitArrayWithLargestSum\bin\Debug\net10.0\SplitArrayWithLargestSum.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\SplitArrayWithLargestSum\SplitArrayWithLargestSum\bin\Debug\net10.0\SplitArrayWithLargestSum.dll
+C:\Users\mdhanabalan\Videos\Striver\SplitArrayWithLargestSum\SplitArrayWithLargestSum\bin\Debug\net10.0\SplitArrayWithLargestSum.pdb
+C:\Users\mdhanabalan\Videos\Striver\SplitArrayWithLargestSum\SplitArrayWithLargestSum\obj\Debug\net10.0\SplitArrayWithLargestSum.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\SplitArrayWithLargestSum\SplitArrayWithLargestSum\obj\Debug\net10.0\SplitArrayWithLargestSum.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\SplitArrayWithLargestSum\SplitArrayWithLargestSum\obj\Debug\net10.0\SplitArrayWithLargestSum.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\SplitArrayWithLargestSum\SplitArrayWithLargestSum\obj\Debug\net10.0\SplitArrayWithLargestSum.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\SplitArrayWithLargestSum\SplitArrayWithLargestSum\obj\Debug\net10.0\SplitArrayWithLargestSum.dll
+C:\Users\mdhanabalan\Videos\Striver\SplitArrayWithLargestSum\SplitArrayWithLargestSum\obj\Debug\net10.0\refint\SplitArrayWithLargestSum.dll
+C:\Users\mdhanabalan\Videos\Striver\SplitArrayWithLargestSum\SplitArrayWithLargestSum\obj\Debug\net10.0\SplitArrayWithLargestSum.pdb
+C:\Users\mdhanabalan\Videos\Striver\SplitArrayWithLargestSum\SplitArrayWithLargestSum\obj\Debug\net10.0\SplitArrayWithLargestSum.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\SplitArrayWithLargestSum\SplitArrayWithLargestSum\obj\Debug\net10.0\ref\SplitArrayWithLargestSum.dll

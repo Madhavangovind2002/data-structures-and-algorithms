@@ -1,0 +1,27 @@
+﻿using System;
+namespace FirstAndLastOccurenceOfTarget;
+public class FirstAndLastOccurenceOfElementInArray
+{
+    public static void Main(string[] args)
+    {
+        int[] arr = { 5, 7, 7, 8, 8, 10 };
+
+    }
+
+    public static int[] GetFirstAndLastOccurenceOfElementInArray(int[] arr, int target)
+    {
+        int[] result = { -1, -1 };
+        int left = 0;
+        int count = 0;
+        int right = arr.Length;
+        while (left<=right)
+        {
+            int mid = (left + right) / 2;
+            if (arr[mid] == target)
+            {
+                count == 0 ? result[0] = mid : result[1] = mid;
+            }
+        }
+        return result;
+    }
+}

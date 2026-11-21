@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\CheckIfLinkedListIsPalindrome\CheckIfLinkedListIsPalindrome\bin\Debug\net10.0\CheckIfLinkedListIsPalindrome.exe
+C:\Users\mdhanabalan\Videos\Striver\CheckIfLinkedListIsPalindrome\CheckIfLinkedListIsPalindrome\bin\Debug\net10.0\CheckIfLinkedListIsPalindrome.deps.json
+C:\Users\mdhanabalan\Videos\Striver\CheckIfLinkedListIsPalindrome\CheckIfLinkedListIsPalindrome\bin\Debug\net10.0\CheckIfLinkedListIsPalindrome.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\CheckIfLinkedListIsPalindrome\CheckIfLinkedListIsPalindrome\bin\Debug\net10.0\CheckIfLinkedListIsPalindrome.dll
+C:\Users\mdhanabalan\Videos\Striver\CheckIfLinkedListIsPalindrome\CheckIfLinkedListIsPalindrome\bin\Debug\net10.0\CheckIfLinkedListIsPalindrome.pdb
+C:\Users\mdhanabalan\Videos\Striver\CheckIfLinkedListIsPalindrome\CheckIfLinkedListIsPalindrome\obj\Debug\net10.0\CheckIfLinkedListIsPalindrome.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\CheckIfLinkedListIsPalindrome\CheckIfLinkedListIsPalindrome\obj\Debug\net10.0\CheckIfLinkedListIsPalindrome.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\CheckIfLinkedListIsPalindrome\CheckIfLinkedListIsPalindrome\obj\Debug\net10.0\CheckIfLinkedListIsPalindrome.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\CheckIfLinkedListIsPalindrome\CheckIfLinkedListIsPalindrome\obj\Debug\net10.0\CheckIfLinkedListIsPalindrome.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\CheckIfLinkedListIsPalindrome\CheckIfLinkedListIsPalindrome\obj\Debug\net10.0\CheckIfLinkedListIsPalindrome.dll
+C:\Users\mdhanabalan\Videos\Striver\CheckIfLinkedListIsPalindrome\CheckIfLinkedListIsPalindrome\obj\Debug\net10.0\refint\CheckIfLinkedListIsPalindrome.dll
+C:\Users\mdhanabalan\Videos\Striver\CheckIfLinkedListIsPalindrome\CheckIfLinkedListIsPalindrome\obj\Debug\net10.0\CheckIfLinkedListIsPalindrome.pdb
+C:\Users\mdhanabalan\Videos\Striver\CheckIfLinkedListIsPalindrome\CheckIfLinkedListIsPalindrome\obj\Debug\net10.0\CheckIfLinkedListIsPalindrome.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\CheckIfLinkedListIsPalindrome\CheckIfLinkedListIsPalindrome\obj\Debug\net10.0\ref\CheckIfLinkedListIsPalindrome.dll

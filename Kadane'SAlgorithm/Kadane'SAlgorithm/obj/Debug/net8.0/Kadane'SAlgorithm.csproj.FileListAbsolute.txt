@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\Kadane'SAlgorithm\Kadane'SAlgorithm\bin\Debug\net8.0\Kadane'SAlgorithm.exe
+C:\Users\mdhanabalan\Videos\Striver\Kadane'SAlgorithm\Kadane'SAlgorithm\bin\Debug\net8.0\Kadane'SAlgorithm.deps.json
+C:\Users\mdhanabalan\Videos\Striver\Kadane'SAlgorithm\Kadane'SAlgorithm\bin\Debug\net8.0\Kadane'SAlgorithm.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\Kadane'SAlgorithm\Kadane'SAlgorithm\bin\Debug\net8.0\Kadane'SAlgorithm.dll
+C:\Users\mdhanabalan\Videos\Striver\Kadane'SAlgorithm\Kadane'SAlgorithm\bin\Debug\net8.0\Kadane'SAlgorithm.pdb
+C:\Users\mdhanabalan\Videos\Striver\Kadane'SAlgorithm\Kadane'SAlgorithm\obj\Debug\net8.0\Kadane'SAlgorithm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\Kadane'SAlgorithm\Kadane'SAlgorithm\obj\Debug\net8.0\Kadane'SAlgorithm.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\Kadane'SAlgorithm\Kadane'SAlgorithm\obj\Debug\net8.0\Kadane'SAlgorithm.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\Kadane'SAlgorithm\Kadane'SAlgorithm\obj\Debug\net8.0\Kadane'SAlgorithm.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\Kadane'SAlgorithm\Kadane'SAlgorithm\obj\Debug\net8.0\Kadane'SAlgorithm.dll
+C:\Users\mdhanabalan\Videos\Striver\Kadane'SAlgorithm\Kadane'SAlgorithm\obj\Debug\net8.0\refint\Kadane'SAlgorithm.dll
+C:\Users\mdhanabalan\Videos\Striver\Kadane'SAlgorithm\Kadane'SAlgorithm\obj\Debug\net8.0\Kadane'SAlgorithm.pdb
+C:\Users\mdhanabalan\Videos\Striver\Kadane'SAlgorithm\Kadane'SAlgorithm\obj\Debug\net8.0\Kadane'SAlgorithm.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\Kadane'SAlgorithm\Kadane'SAlgorithm\obj\Debug\net8.0\ref\Kadane'SAlgorithm.dll

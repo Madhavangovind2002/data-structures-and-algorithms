@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\MergeSortCorrect\MergeSortCorrect\bin\Debug\net10.0\MergeSortCorrect.exe
+C:\Users\mdhanabalan\Videos\Striver\MergeSortCorrect\MergeSortCorrect\bin\Debug\net10.0\MergeSortCorrect.deps.json
+C:\Users\mdhanabalan\Videos\Striver\MergeSortCorrect\MergeSortCorrect\bin\Debug\net10.0\MergeSortCorrect.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\MergeSortCorrect\MergeSortCorrect\bin\Debug\net10.0\MergeSortCorrect.dll
+C:\Users\mdhanabalan\Videos\Striver\MergeSortCorrect\MergeSortCorrect\bin\Debug\net10.0\MergeSortCorrect.pdb
+C:\Users\mdhanabalan\Videos\Striver\MergeSortCorrect\MergeSortCorrect\obj\Debug\net10.0\MergeSortCorrect.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\MergeSortCorrect\MergeSortCorrect\obj\Debug\net10.0\MergeSortCorrect.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\MergeSortCorrect\MergeSortCorrect\obj\Debug\net10.0\MergeSortCorrect.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\MergeSortCorrect\MergeSortCorrect\obj\Debug\net10.0\MergeSortCorrect.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\MergeSortCorrect\MergeSortCorrect\obj\Debug\net10.0\MergeSortCorrect.dll
+C:\Users\mdhanabalan\Videos\Striver\MergeSortCorrect\MergeSortCorrect\obj\Debug\net10.0\refint\MergeSortCorrect.dll
+C:\Users\mdhanabalan\Videos\Striver\MergeSortCorrect\MergeSortCorrect\obj\Debug\net10.0\MergeSortCorrect.pdb
+C:\Users\mdhanabalan\Videos\Striver\MergeSortCorrect\MergeSortCorrect\obj\Debug\net10.0\MergeSortCorrect.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\MergeSortCorrect\MergeSortCorrect\obj\Debug\net10.0\ref\MergeSortCorrect.dll

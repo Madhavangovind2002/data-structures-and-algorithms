@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\StackSorting\StackSorting\bin\Debug\net10.0\StackSorting.exe
+C:\Users\mdhanabalan\Videos\Striver\StackSorting\StackSorting\bin\Debug\net10.0\StackSorting.deps.json
+C:\Users\mdhanabalan\Videos\Striver\StackSorting\StackSorting\bin\Debug\net10.0\StackSorting.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\StackSorting\StackSorting\bin\Debug\net10.0\StackSorting.dll
+C:\Users\mdhanabalan\Videos\Striver\StackSorting\StackSorting\bin\Debug\net10.0\StackSorting.pdb
+C:\Users\mdhanabalan\Videos\Striver\StackSorting\StackSorting\obj\Debug\net10.0\StackSorting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\StackSorting\StackSorting\obj\Debug\net10.0\StackSorting.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\StackSorting\StackSorting\obj\Debug\net10.0\StackSorting.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\StackSorting\StackSorting\obj\Debug\net10.0\StackSorting.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\StackSorting\StackSorting\obj\Debug\net10.0\StackSorting.dll
+C:\Users\mdhanabalan\Videos\Striver\StackSorting\StackSorting\obj\Debug\net10.0\refint\StackSorting.dll
+C:\Users\mdhanabalan\Videos\Striver\StackSorting\StackSorting\obj\Debug\net10.0\StackSorting.pdb
+C:\Users\mdhanabalan\Videos\Striver\StackSorting\StackSorting\obj\Debug\net10.0\StackSorting.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\StackSorting\StackSorting\obj\Debug\net10.0\ref\StackSorting.dll

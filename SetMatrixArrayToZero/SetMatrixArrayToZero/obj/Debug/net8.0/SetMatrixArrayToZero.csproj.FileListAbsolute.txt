@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\SetMatrixArrayToZero\SetMatrixArrayToZero\bin\Debug\net8.0\SetMatrixArrayToZero.exe
+C:\Users\mdhanabalan\Videos\Striver\SetMatrixArrayToZero\SetMatrixArrayToZero\bin\Debug\net8.0\SetMatrixArrayToZero.deps.json
+C:\Users\mdhanabalan\Videos\Striver\SetMatrixArrayToZero\SetMatrixArrayToZero\bin\Debug\net8.0\SetMatrixArrayToZero.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\SetMatrixArrayToZero\SetMatrixArrayToZero\bin\Debug\net8.0\SetMatrixArrayToZero.dll
+C:\Users\mdhanabalan\Videos\Striver\SetMatrixArrayToZero\SetMatrixArrayToZero\bin\Debug\net8.0\SetMatrixArrayToZero.pdb
+C:\Users\mdhanabalan\Videos\Striver\SetMatrixArrayToZero\SetMatrixArrayToZero\obj\Debug\net8.0\SetMatrixArrayToZero.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\SetMatrixArrayToZero\SetMatrixArrayToZero\obj\Debug\net8.0\SetMatrixArrayToZero.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\SetMatrixArrayToZero\SetMatrixArrayToZero\obj\Debug\net8.0\SetMatrixArrayToZero.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\SetMatrixArrayToZero\SetMatrixArrayToZero\obj\Debug\net8.0\SetMatrixArrayToZero.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\SetMatrixArrayToZero\SetMatrixArrayToZero\obj\Debug\net8.0\SetMatrixArrayToZero.dll
+C:\Users\mdhanabalan\Videos\Striver\SetMatrixArrayToZero\SetMatrixArrayToZero\obj\Debug\net8.0\refint\SetMatrixArrayToZero.dll
+C:\Users\mdhanabalan\Videos\Striver\SetMatrixArrayToZero\SetMatrixArrayToZero\obj\Debug\net8.0\SetMatrixArrayToZero.pdb
+C:\Users\mdhanabalan\Videos\Striver\SetMatrixArrayToZero\SetMatrixArrayToZero\obj\Debug\net8.0\SetMatrixArrayToZero.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\SetMatrixArrayToZero\SetMatrixArrayToZero\obj\Debug\net8.0\ref\SetMatrixArrayToZero.dll

@@ -1,0 +1,2 @@
+wwwroot\Index.html
+C:\Users\mdhanabalan\Videos\Striver\OAuthUsingSocialLogin\OAuthUsingSocialLogin\wwwroot\Index.html

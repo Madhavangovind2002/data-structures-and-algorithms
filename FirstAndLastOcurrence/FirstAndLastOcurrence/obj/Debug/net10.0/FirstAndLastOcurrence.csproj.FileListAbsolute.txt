@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\FirstAndLastOcurrence\FirstAndLastOcurrence\bin\Debug\net10.0\FirstAndLastOcurrence.exe
+C:\Users\mdhanabalan\Videos\Striver\FirstAndLastOcurrence\FirstAndLastOcurrence\bin\Debug\net10.0\FirstAndLastOcurrence.deps.json
+C:\Users\mdhanabalan\Videos\Striver\FirstAndLastOcurrence\FirstAndLastOcurrence\bin\Debug\net10.0\FirstAndLastOcurrence.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\FirstAndLastOcurrence\FirstAndLastOcurrence\bin\Debug\net10.0\FirstAndLastOcurrence.dll
+C:\Users\mdhanabalan\Videos\Striver\FirstAndLastOcurrence\FirstAndLastOcurrence\bin\Debug\net10.0\FirstAndLastOcurrence.pdb
+C:\Users\mdhanabalan\Videos\Striver\FirstAndLastOcurrence\FirstAndLastOcurrence\obj\Debug\net10.0\FirstAndLastOcurrence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\FirstAndLastOcurrence\FirstAndLastOcurrence\obj\Debug\net10.0\FirstAndLastOcurrence.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\FirstAndLastOcurrence\FirstAndLastOcurrence\obj\Debug\net10.0\FirstAndLastOcurrence.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\FirstAndLastOcurrence\FirstAndLastOcurrence\obj\Debug\net10.0\FirstAndLastOcurrence.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\FirstAndLastOcurrence\FirstAndLastOcurrence\obj\Debug\net10.0\FirstAndLastOcurrence.dll
+C:\Users\mdhanabalan\Videos\Striver\FirstAndLastOcurrence\FirstAndLastOcurrence\obj\Debug\net10.0\refint\FirstAndLastOcurrence.dll
+C:\Users\mdhanabalan\Videos\Striver\FirstAndLastOcurrence\FirstAndLastOcurrence\obj\Debug\net10.0\FirstAndLastOcurrence.pdb
+C:\Users\mdhanabalan\Videos\Striver\FirstAndLastOcurrence\FirstAndLastOcurrence\obj\Debug\net10.0\FirstAndLastOcurrence.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\FirstAndLastOcurrence\FirstAndLastOcurrence\obj\Debug\net10.0\ref\FirstAndLastOcurrence.dll

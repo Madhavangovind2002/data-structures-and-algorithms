@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\Debug_contest_8_16\Debug_contest_8_16\bin\Debug\net9.0\Debug_contest_8_16.exe
+C:\Users\mdhanabalan\Videos\Striver\Debug_contest_8_16\Debug_contest_8_16\bin\Debug\net9.0\Debug_contest_8_16.deps.json
+C:\Users\mdhanabalan\Videos\Striver\Debug_contest_8_16\Debug_contest_8_16\bin\Debug\net9.0\Debug_contest_8_16.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\Debug_contest_8_16\Debug_contest_8_16\bin\Debug\net9.0\Debug_contest_8_16.dll
+C:\Users\mdhanabalan\Videos\Striver\Debug_contest_8_16\Debug_contest_8_16\bin\Debug\net9.0\Debug_contest_8_16.pdb
+C:\Users\mdhanabalan\Videos\Striver\Debug_contest_8_16\Debug_contest_8_16\obj\Debug\net9.0\Debug_contest_8_16.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\Debug_contest_8_16\Debug_contest_8_16\obj\Debug\net9.0\Debug_contest_8_16.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\Debug_contest_8_16\Debug_contest_8_16\obj\Debug\net9.0\Debug_contest_8_16.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\Debug_contest_8_16\Debug_contest_8_16\obj\Debug\net9.0\Debug_contest_8_16.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\Debug_contest_8_16\Debug_contest_8_16\obj\Debug\net9.0\Debug_contest_8_16.dll
+C:\Users\mdhanabalan\Videos\Striver\Debug_contest_8_16\Debug_contest_8_16\obj\Debug\net9.0\refint\Debug_contest_8_16.dll
+C:\Users\mdhanabalan\Videos\Striver\Debug_contest_8_16\Debug_contest_8_16\obj\Debug\net9.0\Debug_contest_8_16.pdb
+C:\Users\mdhanabalan\Videos\Striver\Debug_contest_8_16\Debug_contest_8_16\obj\Debug\net9.0\Debug_contest_8_16.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\Debug_contest_8_16\Debug_contest_8_16\obj\Debug\net9.0\ref\Debug_contest_8_16.dll

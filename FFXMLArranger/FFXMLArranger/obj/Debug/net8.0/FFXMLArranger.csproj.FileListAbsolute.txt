@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\FFXMLArranger\FFXMLArranger\bin\Debug\net8.0\FFXMLArranger.exe
+C:\Users\mdhanabalan\Videos\Striver\FFXMLArranger\FFXMLArranger\bin\Debug\net8.0\FFXMLArranger.deps.json
+C:\Users\mdhanabalan\Videos\Striver\FFXMLArranger\FFXMLArranger\bin\Debug\net8.0\FFXMLArranger.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\FFXMLArranger\FFXMLArranger\bin\Debug\net8.0\FFXMLArranger.dll
+C:\Users\mdhanabalan\Videos\Striver\FFXMLArranger\FFXMLArranger\bin\Debug\net8.0\FFXMLArranger.pdb
+C:\Users\mdhanabalan\Videos\Striver\FFXMLArranger\FFXMLArranger\obj\Debug\net8.0\FFXMLArranger.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\FFXMLArranger\FFXMLArranger\obj\Debug\net8.0\FFXMLArranger.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\FFXMLArranger\FFXMLArranger\obj\Debug\net8.0\FFXMLArranger.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\FFXMLArranger\FFXMLArranger\obj\Debug\net8.0\FFXMLArranger.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\FFXMLArranger\FFXMLArranger\obj\Debug\net8.0\FFXMLArranger.dll
+C:\Users\mdhanabalan\Videos\Striver\FFXMLArranger\FFXMLArranger\obj\Debug\net8.0\refint\FFXMLArranger.dll
+C:\Users\mdhanabalan\Videos\Striver\FFXMLArranger\FFXMLArranger\obj\Debug\net8.0\FFXMLArranger.pdb
+C:\Users\mdhanabalan\Videos\Striver\FFXMLArranger\FFXMLArranger\obj\Debug\net8.0\FFXMLArranger.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\FFXMLArranger\FFXMLArranger\obj\Debug\net8.0\ref\FFXMLArranger.dll

@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\ListOfPossibleSubSequence\ListOfPossibleSubSequence\bin\Debug\net10.0\ListOfPossibleSubSequence.exe
+C:\Users\mdhanabalan\Videos\Striver\ListOfPossibleSubSequence\ListOfPossibleSubSequence\bin\Debug\net10.0\ListOfPossibleSubSequence.deps.json
+C:\Users\mdhanabalan\Videos\Striver\ListOfPossibleSubSequence\ListOfPossibleSubSequence\bin\Debug\net10.0\ListOfPossibleSubSequence.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\ListOfPossibleSubSequence\ListOfPossibleSubSequence\bin\Debug\net10.0\ListOfPossibleSubSequence.dll
+C:\Users\mdhanabalan\Videos\Striver\ListOfPossibleSubSequence\ListOfPossibleSubSequence\bin\Debug\net10.0\ListOfPossibleSubSequence.pdb
+C:\Users\mdhanabalan\Videos\Striver\ListOfPossibleSubSequence\ListOfPossibleSubSequence\obj\Debug\net10.0\ListOfPossibleSubSequence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\ListOfPossibleSubSequence\ListOfPossibleSubSequence\obj\Debug\net10.0\ListOfPossibleSubSequence.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\ListOfPossibleSubSequence\ListOfPossibleSubSequence\obj\Debug\net10.0\ListOfPossibleSubSequence.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\ListOfPossibleSubSequence\ListOfPossibleSubSequence\obj\Debug\net10.0\ListOfPossibleSubSequence.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\ListOfPossibleSubSequence\ListOfPossibleSubSequence\obj\Debug\net10.0\ListOfPossibleSubSequence.dll
+C:\Users\mdhanabalan\Videos\Striver\ListOfPossibleSubSequence\ListOfPossibleSubSequence\obj\Debug\net10.0\refint\ListOfPossibleSubSequence.dll
+C:\Users\mdhanabalan\Videos\Striver\ListOfPossibleSubSequence\ListOfPossibleSubSequence\obj\Debug\net10.0\ListOfPossibleSubSequence.pdb
+C:\Users\mdhanabalan\Videos\Striver\ListOfPossibleSubSequence\ListOfPossibleSubSequence\obj\Debug\net10.0\ListOfPossibleSubSequence.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\ListOfPossibleSubSequence\ListOfPossibleSubSequence\obj\Debug\net10.0\ref\ListOfPossibleSubSequence.dll

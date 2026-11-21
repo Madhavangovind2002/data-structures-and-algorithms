@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\AtoIRecursion\AtoIRecursion\bin\Debug\net10.0\AtoIRecursion.exe
+C:\Users\mdhanabalan\Videos\Striver\AtoIRecursion\AtoIRecursion\bin\Debug\net10.0\AtoIRecursion.deps.json
+C:\Users\mdhanabalan\Videos\Striver\AtoIRecursion\AtoIRecursion\bin\Debug\net10.0\AtoIRecursion.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\AtoIRecursion\AtoIRecursion\bin\Debug\net10.0\AtoIRecursion.dll
+C:\Users\mdhanabalan\Videos\Striver\AtoIRecursion\AtoIRecursion\bin\Debug\net10.0\AtoIRecursion.pdb
+C:\Users\mdhanabalan\Videos\Striver\AtoIRecursion\AtoIRecursion\obj\Debug\net10.0\AtoIRecursion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\AtoIRecursion\AtoIRecursion\obj\Debug\net10.0\AtoIRecursion.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\AtoIRecursion\AtoIRecursion\obj\Debug\net10.0\AtoIRecursion.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\AtoIRecursion\AtoIRecursion\obj\Debug\net10.0\AtoIRecursion.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\AtoIRecursion\AtoIRecursion\obj\Debug\net10.0\AtoIRecursion.dll
+C:\Users\mdhanabalan\Videos\Striver\AtoIRecursion\AtoIRecursion\obj\Debug\net10.0\refint\AtoIRecursion.dll
+C:\Users\mdhanabalan\Videos\Striver\AtoIRecursion\AtoIRecursion\obj\Debug\net10.0\AtoIRecursion.pdb
+C:\Users\mdhanabalan\Videos\Striver\AtoIRecursion\AtoIRecursion\obj\Debug\net10.0\AtoIRecursion.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\AtoIRecursion\AtoIRecursion\obj\Debug\net10.0\ref\AtoIRecursion.dll

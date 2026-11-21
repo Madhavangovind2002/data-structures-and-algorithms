@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\TreesFormation\TreesFormation\bin\Debug\net10.0\TreesFormation.exe
+C:\Users\mdhanabalan\Videos\Striver\TreesFormation\TreesFormation\bin\Debug\net10.0\TreesFormation.deps.json
+C:\Users\mdhanabalan\Videos\Striver\TreesFormation\TreesFormation\bin\Debug\net10.0\TreesFormation.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\TreesFormation\TreesFormation\bin\Debug\net10.0\TreesFormation.dll
+C:\Users\mdhanabalan\Videos\Striver\TreesFormation\TreesFormation\bin\Debug\net10.0\TreesFormation.pdb
+C:\Users\mdhanabalan\Videos\Striver\TreesFormation\TreesFormation\obj\Debug\net10.0\TreesFormation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\TreesFormation\TreesFormation\obj\Debug\net10.0\TreesFormation.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\TreesFormation\TreesFormation\obj\Debug\net10.0\TreesFormation.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\TreesFormation\TreesFormation\obj\Debug\net10.0\TreesFormation.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\TreesFormation\TreesFormation\obj\Debug\net10.0\TreesFormation.dll
+C:\Users\mdhanabalan\Videos\Striver\TreesFormation\TreesFormation\obj\Debug\net10.0\refint\TreesFormation.dll
+C:\Users\mdhanabalan\Videos\Striver\TreesFormation\TreesFormation\obj\Debug\net10.0\TreesFormation.pdb
+C:\Users\mdhanabalan\Videos\Striver\TreesFormation\TreesFormation\obj\Debug\net10.0\TreesFormation.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\TreesFormation\TreesFormation\obj\Debug\net10.0\ref\TreesFormation.dll

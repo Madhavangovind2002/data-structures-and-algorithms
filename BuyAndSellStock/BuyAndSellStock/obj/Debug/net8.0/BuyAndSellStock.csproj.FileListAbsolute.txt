@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\BuyAndSellStock\BuyAndSellStock\bin\Debug\net8.0\BuyAndSellStock.exe
+C:\Users\mdhanabalan\Videos\Striver\BuyAndSellStock\BuyAndSellStock\bin\Debug\net8.0\BuyAndSellStock.deps.json
+C:\Users\mdhanabalan\Videos\Striver\BuyAndSellStock\BuyAndSellStock\bin\Debug\net8.0\BuyAndSellStock.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\BuyAndSellStock\BuyAndSellStock\bin\Debug\net8.0\BuyAndSellStock.dll
+C:\Users\mdhanabalan\Videos\Striver\BuyAndSellStock\BuyAndSellStock\bin\Debug\net8.0\BuyAndSellStock.pdb
+C:\Users\mdhanabalan\Videos\Striver\BuyAndSellStock\BuyAndSellStock\obj\Debug\net8.0\BuyAndSellStock.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\BuyAndSellStock\BuyAndSellStock\obj\Debug\net8.0\BuyAndSellStock.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\BuyAndSellStock\BuyAndSellStock\obj\Debug\net8.0\BuyAndSellStock.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\BuyAndSellStock\BuyAndSellStock\obj\Debug\net8.0\BuyAndSellStock.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\BuyAndSellStock\BuyAndSellStock\obj\Debug\net8.0\BuyAndSellStock.dll
+C:\Users\mdhanabalan\Videos\Striver\BuyAndSellStock\BuyAndSellStock\obj\Debug\net8.0\refint\BuyAndSellStock.dll
+C:\Users\mdhanabalan\Videos\Striver\BuyAndSellStock\BuyAndSellStock\obj\Debug\net8.0\BuyAndSellStock.pdb
+C:\Users\mdhanabalan\Videos\Striver\BuyAndSellStock\BuyAndSellStock\obj\Debug\net8.0\BuyAndSellStock.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\BuyAndSellStock\BuyAndSellStock\obj\Debug\net8.0\ref\BuyAndSellStock.dll

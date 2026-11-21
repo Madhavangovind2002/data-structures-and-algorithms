@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "SplitArrayWithLargestSum/1.0.0": {
+        "runtime": {
+          "SplitArrayWithLargestSum.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SplitArrayWithLargestSum/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

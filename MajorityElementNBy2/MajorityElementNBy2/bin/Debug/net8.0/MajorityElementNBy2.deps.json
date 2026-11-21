@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "MajorityElementNBy2/1.0.0": {
+        "runtime": {
+          "MajorityElementNBy2.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MajorityElementNBy2/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

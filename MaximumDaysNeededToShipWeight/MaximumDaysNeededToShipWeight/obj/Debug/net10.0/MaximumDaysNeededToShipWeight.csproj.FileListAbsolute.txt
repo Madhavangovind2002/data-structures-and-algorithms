@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\MaximumDaysNeededToShipWeight\MaximumDaysNeededToShipWeight\bin\Debug\net10.0\MaximumDaysNeededToShipWeight.exe
+C:\Users\mdhanabalan\Videos\Striver\MaximumDaysNeededToShipWeight\MaximumDaysNeededToShipWeight\bin\Debug\net10.0\MaximumDaysNeededToShipWeight.deps.json
+C:\Users\mdhanabalan\Videos\Striver\MaximumDaysNeededToShipWeight\MaximumDaysNeededToShipWeight\bin\Debug\net10.0\MaximumDaysNeededToShipWeight.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\MaximumDaysNeededToShipWeight\MaximumDaysNeededToShipWeight\bin\Debug\net10.0\MaximumDaysNeededToShipWeight.dll
+C:\Users\mdhanabalan\Videos\Striver\MaximumDaysNeededToShipWeight\MaximumDaysNeededToShipWeight\bin\Debug\net10.0\MaximumDaysNeededToShipWeight.pdb
+C:\Users\mdhanabalan\Videos\Striver\MaximumDaysNeededToShipWeight\MaximumDaysNeededToShipWeight\obj\Debug\net10.0\MaximumDaysNeededToShipWeight.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\MaximumDaysNeededToShipWeight\MaximumDaysNeededToShipWeight\obj\Debug\net10.0\MaximumDaysNeededToShipWeight.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\MaximumDaysNeededToShipWeight\MaximumDaysNeededToShipWeight\obj\Debug\net10.0\MaximumDaysNeededToShipWeight.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\MaximumDaysNeededToShipWeight\MaximumDaysNeededToShipWeight\obj\Debug\net10.0\MaximumDaysNeededToShipWeight.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\MaximumDaysNeededToShipWeight\MaximumDaysNeededToShipWeight\obj\Debug\net10.0\MaximumDaysNeededToShipWeight.dll
+C:\Users\mdhanabalan\Videos\Striver\MaximumDaysNeededToShipWeight\MaximumDaysNeededToShipWeight\obj\Debug\net10.0\refint\MaximumDaysNeededToShipWeight.dll
+C:\Users\mdhanabalan\Videos\Striver\MaximumDaysNeededToShipWeight\MaximumDaysNeededToShipWeight\obj\Debug\net10.0\MaximumDaysNeededToShipWeight.pdb
+C:\Users\mdhanabalan\Videos\Striver\MaximumDaysNeededToShipWeight\MaximumDaysNeededToShipWeight\obj\Debug\net10.0\MaximumDaysNeededToShipWeight.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\MaximumDaysNeededToShipWeight\MaximumDaysNeededToShipWeight\obj\Debug\net10.0\ref\MaximumDaysNeededToShipWeight.dll

@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\SquareOfAGivenNumber\SquareOfAGivenNumber\obj\Debug\net10.0\SquareRootOfAGivenNumber.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\SquareOfAGivenNumber\SquareOfAGivenNumber\obj\Debug\net10.0\SquareRootOfAGivenNumber.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\SquareOfAGivenNumber\SquareOfAGivenNumber\obj\Debug\net10.0\SquareRootOfAGivenNumber.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\SquareOfAGivenNumber\SquareOfAGivenNumber\obj\Debug\net10.0\SquareRootOfAGivenNumber.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\SquareOfAGivenNumber\SquareOfAGivenNumber\bin\Debug\net10.0\SquareRootOfAGivenNumber.exe
+C:\Users\mdhanabalan\Videos\Striver\SquareOfAGivenNumber\SquareOfAGivenNumber\bin\Debug\net10.0\SquareRootOfAGivenNumber.deps.json
+C:\Users\mdhanabalan\Videos\Striver\SquareOfAGivenNumber\SquareOfAGivenNumber\bin\Debug\net10.0\SquareRootOfAGivenNumber.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\SquareOfAGivenNumber\SquareOfAGivenNumber\bin\Debug\net10.0\SquareRootOfAGivenNumber.dll
+C:\Users\mdhanabalan\Videos\Striver\SquareOfAGivenNumber\SquareOfAGivenNumber\bin\Debug\net10.0\SquareRootOfAGivenNumber.pdb
+C:\Users\mdhanabalan\Videos\Striver\SquareOfAGivenNumber\SquareOfAGivenNumber\obj\Debug\net10.0\SquareRootOfAGivenNumber.dll
+C:\Users\mdhanabalan\Videos\Striver\SquareOfAGivenNumber\SquareOfAGivenNumber\obj\Debug\net10.0\refint\SquareRootOfAGivenNumber.dll
+C:\Users\mdhanabalan\Videos\Striver\SquareOfAGivenNumber\SquareOfAGivenNumber\obj\Debug\net10.0\SquareRootOfAGivenNumber.pdb
+C:\Users\mdhanabalan\Videos\Striver\SquareOfAGivenNumber\SquareOfAGivenNumber\obj\Debug\net10.0\SquareRootOfAGivenNumber.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\SquareOfAGivenNumber\SquareOfAGivenNumber\obj\Debug\net10.0\ref\SquareRootOfAGivenNumber.dll

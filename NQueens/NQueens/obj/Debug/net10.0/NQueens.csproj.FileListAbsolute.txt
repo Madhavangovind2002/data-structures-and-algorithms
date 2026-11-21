@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\NQueens\NQueens\bin\Debug\net10.0\NQueens.exe
+C:\Users\mdhanabalan\Videos\Striver\NQueens\NQueens\bin\Debug\net10.0\NQueens.deps.json
+C:\Users\mdhanabalan\Videos\Striver\NQueens\NQueens\bin\Debug\net10.0\NQueens.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\NQueens\NQueens\bin\Debug\net10.0\NQueens.dll
+C:\Users\mdhanabalan\Videos\Striver\NQueens\NQueens\bin\Debug\net10.0\NQueens.pdb
+C:\Users\mdhanabalan\Videos\Striver\NQueens\NQueens\obj\Debug\net10.0\NQueens.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\NQueens\NQueens\obj\Debug\net10.0\NQueens.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\NQueens\NQueens\obj\Debug\net10.0\NQueens.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\NQueens\NQueens\obj\Debug\net10.0\NQueens.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\NQueens\NQueens\obj\Debug\net10.0\NQueens.dll
+C:\Users\mdhanabalan\Videos\Striver\NQueens\NQueens\obj\Debug\net10.0\refint\NQueens.dll
+C:\Users\mdhanabalan\Videos\Striver\NQueens\NQueens\obj\Debug\net10.0\NQueens.pdb
+C:\Users\mdhanabalan\Videos\Striver\NQueens\NQueens\obj\Debug\net10.0\NQueens.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\NQueens\NQueens\obj\Debug\net10.0\ref\NQueens.dll

@@ -1,0 +1,14 @@
+C:\Users\mdhanabalan\Videos\Striver\RederForFixedLenghtElements\RederForFixedLenghtElements\bin\Debug\net8.0\RederForFixedLenghtElements.exe
+C:\Users\mdhanabalan\Videos\Striver\RederForFixedLenghtElements\RederForFixedLenghtElements\bin\Debug\net8.0\RederForFixedLenghtElements.deps.json
+C:\Users\mdhanabalan\Videos\Striver\RederForFixedLenghtElements\RederForFixedLenghtElements\bin\Debug\net8.0\RederForFixedLenghtElements.runtimeconfig.json
+C:\Users\mdhanabalan\Videos\Striver\RederForFixedLenghtElements\RederForFixedLenghtElements\bin\Debug\net8.0\RederForFixedLenghtElements.dll
+C:\Users\mdhanabalan\Videos\Striver\RederForFixedLenghtElements\RederForFixedLenghtElements\bin\Debug\net8.0\RederForFixedLenghtElements.pdb
+C:\Users\mdhanabalan\Videos\Striver\RederForFixedLenghtElements\RederForFixedLenghtElements\obj\Debug\net8.0\RederForFixedLenghtElements.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdhanabalan\Videos\Striver\RederForFixedLenghtElements\RederForFixedLenghtElements\obj\Debug\net8.0\RederForFixedLenghtElements.AssemblyInfoInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\RederForFixedLenghtElements\RederForFixedLenghtElements\obj\Debug\net8.0\RederForFixedLenghtElements.AssemblyInfo.cs
+C:\Users\mdhanabalan\Videos\Striver\RederForFixedLenghtElements\RederForFixedLenghtElements\obj\Debug\net8.0\RederForFixedLenghtElements.csproj.CoreCompileInputs.cache
+C:\Users\mdhanabalan\Videos\Striver\RederForFixedLenghtElements\RederForFixedLenghtElements\obj\Debug\net8.0\RederForFixedLenghtElements.dll
+C:\Users\mdhanabalan\Videos\Striver\RederForFixedLenghtElements\RederForFixedLenghtElements\obj\Debug\net8.0\refint\RederForFixedLenghtElements.dll
+C:\Users\mdhanabalan\Videos\Striver\RederForFixedLenghtElements\RederForFixedLenghtElements\obj\Debug\net8.0\RederForFixedLenghtElements.pdb
+C:\Users\mdhanabalan\Videos\Striver\RederForFixedLenghtElements\RederForFixedLenghtElements\obj\Debug\net8.0\RederForFixedLenghtElements.genruntimeconfig.cache
+C:\Users\mdhanabalan\Videos\Striver\RederForFixedLenghtElements\RederForFixedLenghtElements\obj\Debug\net8.0\ref\RederForFixedLenghtElements.dll
