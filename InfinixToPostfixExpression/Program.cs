@@ -1,4 +1,7 @@
-﻿public class InfinixtoPostFixExpression
+﻿using System;
+using System.Collections.Generic;
+
+public class InfinixtoPostFixExpression
 {
     public static void Main(string[] args)
     {

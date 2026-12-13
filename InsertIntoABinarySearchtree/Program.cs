@@ -1,4 +1,6 @@
-﻿Console.WriteLine("Hello, World!");
+﻿using System;
+using System.Collections.Generic;
+
 public class Node
 {
     public int data;
@@ -24,33 +26,33 @@ public class InserIntoBinaryTree
         root.Left.Right = new Node(3);
         var dataToInsert = int.Parse(Console.ReadLine());
         InserIntoBinaryTree inserIntoBinaryTree = new InserIntoBinaryTree();
-        inserIntoBinaryTree.InsertDataIntoBST(root, null,dataToInsert);
+        inserIntoBinaryTree.InsertDataIntoBST(root, null, dataToInsert);
         IList<int> inOrderPath = new List<int>();
         inserIntoBinaryTree.DisplayTreeInInorderTraversal(root, inOrderPath);
         Console.WriteLine(string.Join(",", inOrderPath));
     }
-    public void InsertDataIntoBST(Node root,Node previousNode, int dataToInsert)
+    public void InsertDataIntoBST(Node root, Node previousNode, int dataToInsert)
     {
-        if (root==null)
+        if (root == null)
         {
             root = new Node(dataToInsert);
             if (root.data > previousNode.data)
             {
-                previousNode.Right= root;
+                previousNode.Right = root;
             }
             else
             {
-                previousNode.Left=root;
+                previousNode.Left = root;
             }
             return;
         }
         if (root.data < dataToInsert)
         {
-            InsertDataIntoBST(root.Right,root, dataToInsert);
+            InsertDataIntoBST(root.Right, root, dataToInsert);
         }
-        else if (root.data>dataToInsert)
+        else if (root.data > dataToInsert)
         {
-            InsertDataIntoBST(root.Left,root, dataToInsert);
+            InsertDataIntoBST(root.Left, root, dataToInsert);
         }
     }
     public void DisplayTreeInInorderTraversal(Node inputTree, IList<int> path)
